@@ -2,11 +2,11 @@
 -- cover | Những kiểu hết pin // của hội hay quên sạc
 -- chat | ĐI CONCERT | 19:20 | Thằng Bạn | dark | Kiểu 1: Điện thoại còn 5 phần trăm | M1M2
 a: tao đi concert mà điện thoại còn năm phần trăm
-b: sạc dự phòng đâu
+b: IMG:sacugreen
+b: sạc dự phòng đâu, mang theo chưa
 a: quên mang rồi
 b: vậy ai chụp hình cho mày
-a: tao đang tính mượn điện thoại người ngồi kế bên
-b: nó chạy mất thì sao
+a: tao tính mượn điện thoại người ngồi kế bên
 -- meme | Shocked-cat-looking-at-phone-Green-Screen.mp4 | | 0.5 | 1.6 | 1
 -- chat | CHỌN SẠC DỰ PHÒNG | 19:45 | Nhỏ Bạn | light | Kiểu 2: Hỏi nên mua loại nào | F1F2
 a: tao định mua sạc dự phòng, mua loại nào

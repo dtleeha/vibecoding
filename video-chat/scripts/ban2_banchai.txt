@@ -1,12 +1,12 @@
 == ban2_banchai | Bàn chải đầu nhỏ
 -- cover | Những kiểu đánh răng // của hội ăn xong là kẹt
 -- chat | ĂN XONG LÀ KẸT | 20:15 | Nhỏ Bạn | light | Kiểu 1: Đi ăn lẩu về | F2F1
-a: tao mới ăn lẩu về
-b: ngon không
-a: ngon, mà giờ kẹt đồ ăn trong răng
-b: lấy tăm đi
-a: tăm thì tao ngại lắm
-b: vậy thử bàn chải đầu nhỏ chưa
+a: tao mới ăn lẩu về, giờ kẹt đồ ăn trong răng
+b: IMG:banchai
+b: thử cây này chưa
+a: bàn chải gì mà đầu nhỏ xíu
+b: nhỏ mới len vào chỗ khó
+a: nghe cũng có lý
 -- meme | Shocked-cat-looking-at-phone-Green-Screen.mp4 | | 0.5 | 1.6 | 1
 -- chat | ĐẦU NHỎ HƠN THƯỜNG | 20:40 | Thằng Bạn | dark | Kiểu 2: Hỏi vì sao nên mua | M2M1
 a: cây này khác bàn chải thường chỗ nào

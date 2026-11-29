@@ -2,8 +2,9 @@
 -- cover | Ai 1 mình thì mua // ai 2 mình thì mua tặng ny
 -- chat | MUA GÌ TẶNG NY | 21:10 | Thằng Bạn | dark | Kiểu 1: Hỏi quà sinh nhật cho người yêu | M1M2
 a: sắp sinh nhật ny tao mà chưa biết mua gì
-b: mày mua gấu bông đi
-a: gấu bông nó có đầy nhà rồi
+b: IMG:gaubong
+b: mày mua con này đi
+a: gấu bông nhà tao có đầy rồi
 b: con này mặt bất cần đời
 a: ủa là sao
 b: nhìn nó là thấy cười xỉu

@@ -2,11 +2,11 @@
 -- cover | Những kiểu chọn kem đánh răng // của hội chọn mãi không xong
 -- chat | CHỌN KEM ĐÁNH RĂNG | 20:05 | Nhỏ Bạn | light | Kiểu 1: Đứng trước kệ kem đánh răng | F2F1
 a: tao đang đứng chọn kem đánh răng nè
-b: chọn gì mà lâu vậy
+b: IMG:kemps
+b: thử hộp xanh tím này chưa
 a: hộp nào cũng nhìn giống nhau
 b: cứ chọn đại đi
 a: sao chọn đại được, ngày nào cũng dùng
-b: nói cũng có lý
 -- meme | Cat-sipping-tea-green-screen.mp4 | | 0.5 | 1.6 | 1
 -- chat | ĐỔI KEM MỚI | 20:30 | Thằng Bạn | dark | Kiểu 2: Thử loại mới | M2M1
 a: dạo này mày dùng kem gì
