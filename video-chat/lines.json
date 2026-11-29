@@ -1,97 +1,72 @@
 [
  {
-  "key": "anhtraisaivat_0_vo",
+  "key": "ban1_gaubong_0_vo",
   "voice": "Ngọc Huyền",
-  "text": "Những kiểu sai vặt , của anh trai"
+  "text": "Ai 1 mình thì mua , ai 2 mình thì mua tặng ny"
  },
  {
-  "key": "anhtraisaivat_1_0",
+  "key": "ban1_gaubong_1_0",
   "voice": "Phạm Tuyên",
-  "text": "em ơi, đang làm gì đó"
+  "text": "sắp sinh nhật ny tao mà chưa biết mua gì"
  },
  {
-  "key": "anhtraisaivat_1_1",
-  "voice": "Ngọc Huyền",
-  "text": "em đang học bài nè"
+  "key": "ban1_gaubong_1_1",
+  "voice": "Hải Đăng",
+  "text": "mày mua gấu bông đi"
  },
  {
-  "key": "anhtraisaivat_1_2",
+  "key": "ban1_gaubong_1_2",
   "voice": "Phạm Tuyên",
-  "text": "vậy tiện thể mua giúp anh ly trà sữa"
+  "text": "gấu bông nó có đầy nhà rồi"
  },
  {
-  "key": "anhtraisaivat_1_3",
-  "voice": "Ngọc Huyền",
-  "text": "tiệm trà sữa cách nhà hai cây số đó"
+  "key": "ban1_gaubong_1_3",
+  "voice": "Hải Đăng",
+  "text": "con này mặt bất cần đời"
  },
  {
-  "key": "anhtraisaivat_1_4",
+  "key": "ban1_gaubong_1_4",
   "voice": "Phạm Tuyên",
-  "text": "thì tiện đường mà"
+  "text": "ủa là sao"
  },
  {
-  "key": "anhtraisaivat_1_5",
+  "key": "ban1_gaubong_1_5",
+  "voice": "Hải Đăng",
+  "text": "nhìn nó là thấy cười xỉu"
+ },
+ {
+  "key": "ban1_gaubong_3_0",
   "voice": "Ngọc Huyền",
-  "text": "đường nào của em, anh nói em nghe"
+  "text": "tao chưa có ny, mua gấu bông làm gì"
  },
  {
-  "key": "anhtraisaivat_3_0",
-  "voice": "Phạm Tuyên",
-  "text": "em gái xinh nhất nhà"
+  "key": "ban1_gaubong_3_1",
+  "voice": "Trúc Ly",
+  "text": "mua về nằm kế bên"
  },
  {
-  "key": "anhtraisaivat_3_1",
+  "key": "ban1_gaubong_3_2",
   "voice": "Ngọc Huyền",
-  "text": "anh cần gì, nói nhanh đi"
+  "text": "nằm kế bên làm gì"
  },
  {
-  "key": "anhtraisaivat_3_2",
-  "voice": "Phạm Tuyên",
-  "text": "lấy giùm anh cái sạc trên bàn"
+  "key": "ban1_gaubong_3_3",
+  "voice": "Trúc Ly",
+  "text": "ôm đi ngủ chứ làm gì"
  },
  {
-  "key": "anhtraisaivat_3_3",
+  "key": "ban1_gaubong_3_4",
   "voice": "Ngọc Huyền",
-  "text": "bàn anh đó, anh tự lấy đi"
+  "text": "nó có nói gì với tao đâu"
  },
  {
-  "key": "anhtraisaivat_3_4",
-  "voice": "Phạm Tuyên",
-  "text": "anh đang nằm, đứng dậy là mất công lắm"
+  "key": "ban1_gaubong_3_5",
+  "voice": "Trúc Ly",
+  "text": "ít ra nó không seen tin nhắn"
  },
  {
-  "key": "anhtraisaivat_3_5",
+  "key": "ban1_gaubong_5_vo",
   "voice": "Ngọc Huyền",
-  "text": "vậy em đứng dậy thì không mất công hả"
- },
- {
-  "key": "anhtraisaivat_5_0",
-  "voice": "Phạm Tuyên",
-  "text": "em ơi, tối nay anh dẫn em đi ăn nha"
- },
- {
-  "key": "anhtraisaivat_5_1",
-  "voice": "Ngọc Huyền",
-  "text": "thiệt hả, sao hôm nay tốt vậy"
- },
- {
-  "key": "anhtraisaivat_5_2",
-  "voice": "Phạm Tuyên",
-  "text": "ừ, em xuống lấy xe giùm anh trước"
- },
- {
-  "key": "anhtraisaivat_5_3",
-  "voice": "Ngọc Huyền",
-  "text": "rồi anh dẫn em đi ăn chứ gì"
- },
- {
-  "key": "anhtraisaivat_5_4",
-  "voice": "Phạm Tuyên",
-  "text": "ừ, em đổ xăng với trả tiền luôn nha"
- },
- {
-  "key": "anhtraisaivat_5_5",
-  "voice": "Ngọc Huyền",
-  "text": "vậy là em dẫn anh đi ăn rồi"
+  "text": "Con thỏ hồng mặt bất cần đời này, nhìn là muốn ôm liền. Ai có người yêu thì mua tặng, ai chưa có thì mua về nằm kế bên. Giỏ hàng ở góc trái video nha."
  }
 ]
