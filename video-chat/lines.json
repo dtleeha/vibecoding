@@ -1,72 +1,67 @@
 [
  {
-  "key": "ban1_gaubong_0_vo",
+  "key": "ban2_banchai_0_vo",
   "voice": "Ngọc Huyền",
-  "text": "Ai 1 mình thì mua , ai 2 mình thì mua tặng ny"
+  "text": "Những kiểu đánh răng , của hội ăn xong là kẹt"
  },
  {
-  "key": "ban1_gaubong_1_0",
-  "voice": "Phạm Tuyên",
-  "text": "sắp sinh nhật ny tao mà chưa biết mua gì"
- },
- {
-  "key": "ban1_gaubong_1_2",
-  "voice": "Hải Đăng",
-  "text": "mày mua con này đi"
- },
- {
-  "key": "ban1_gaubong_1_3",
-  "voice": "Phạm Tuyên",
-  "text": "gấu bông nhà tao có đầy rồi"
- },
- {
-  "key": "ban1_gaubong_1_4",
-  "voice": "Hải Đăng",
-  "text": "con này mặt bất cần đời"
- },
- {
-  "key": "ban1_gaubong_1_5",
-  "voice": "Phạm Tuyên",
-  "text": "ủa là sao"
- },
- {
-  "key": "ban1_gaubong_1_6",
-  "voice": "Hải Đăng",
-  "text": "nhìn nó là thấy cười xỉu"
- },
- {
-  "key": "ban1_gaubong_3_0",
-  "voice": "Ngọc Huyền",
-  "text": "tao chưa có ny, mua gấu bông làm gì"
- },
- {
-  "key": "ban1_gaubong_3_1",
+  "key": "ban2_banchai_1_0",
   "voice": "Trúc Ly",
-  "text": "mua về nằm kế bên"
+  "text": "tao mới ăn lẩu về, giờ kẹt đồ ăn trong răng"
  },
  {
-  "key": "ban1_gaubong_3_2",
+  "key": "ban2_banchai_1_2",
   "voice": "Ngọc Huyền",
-  "text": "nằm kế bên làm gì"
+  "text": "thử cây này chưa"
  },
  {
-  "key": "ban1_gaubong_3_3",
+  "key": "ban2_banchai_1_3",
   "voice": "Trúc Ly",
-  "text": "ôm đi ngủ chứ làm gì"
+  "text": "bàn chải gì mà đầu nhỏ xíu"
  },
  {
-  "key": "ban1_gaubong_3_4",
+  "key": "ban2_banchai_1_4",
   "voice": "Ngọc Huyền",
-  "text": "nó có nói gì với tao đâu"
+  "text": "nhỏ mới len vào chỗ khó"
  },
  {
-  "key": "ban1_gaubong_3_5",
+  "key": "ban2_banchai_1_5",
   "voice": "Trúc Ly",
-  "text": "ít ra nó không seen tin nhắn"
+  "text": "nghe cũng có lý"
  },
  {
-  "key": "ban1_gaubong_5_vo",
+  "key": "ban2_banchai_3_0",
+  "voice": "Hải Đăng",
+  "text": "cây này khác bàn chải thường chỗ nào"
+ },
+ {
+  "key": "ban2_banchai_3_1",
+  "voice": "Phạm Tuyên",
+  "text": "đầu nhỏ, thân cong"
+ },
+ {
+  "key": "ban2_banchai_3_2",
+  "voice": "Hải Đăng",
+  "text": "để làm gì"
+ },
+ {
+  "key": "ban2_banchai_3_3",
+  "voice": "Phạm Tuyên",
+  "text": "để chải mấy chỗ bàn chải to chịu thua"
+ },
+ {
+  "key": "ban2_banchai_3_4",
+  "voice": "Hải Đăng",
+  "text": "nghe cũng hợp lý đó"
+ },
+ {
+  "key": "ban2_banchai_3_5",
+  "voice": "Phạm Tuyên",
+  "text": "nhỏ gọn, bỏ túi mang đi chơi luôn"
+ },
+ {
+  "key": "ban2_banchai_5_vo",
   "voice": "Ngọc Huyền",
-  "text": "Con thỏ hồng mặt bất cần đời này, nhìn là muốn ôm liền. Ai có người yêu thì mua tặng, ai chưa có thì mua về nằm kế bên. Giỏ hàng ở góc trái video nha."
+  "text": "Bàn chải đầu nhỏ, thân cong, nhỏ gọn để bỏ túi đi chơi. Ai hay bị kẹt đồ ăn thì thử xem sao. Giỏ hàng ở góc trái video nha."
  }
 ]
