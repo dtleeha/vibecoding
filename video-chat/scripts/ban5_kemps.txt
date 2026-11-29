@@ -1,0 +1,20 @@
+== ban5_kemps | Kem đánh răng P/S Ultra White
+-- cover | Những kiểu chọn kem đánh răng // của hội chọn mãi không xong
+-- chat | CHỌN KEM ĐÁNH RĂNG | 20:05 | Nhỏ Bạn | light | Kiểu 1: Đứng trước kệ kem đánh răng | F2F1
+a: tao đang đứng chọn kem đánh răng nè
+b: chọn gì mà lâu vậy
+a: hộp nào cũng nhìn giống nhau
+b: cứ chọn đại đi
+a: sao chọn đại được, ngày nào cũng dùng
+b: nói cũng có lý
+-- meme | Cat-sipping-tea-green-screen.mp4 | | 0.5 | 1.6 | 1
+-- chat | ĐỔI KEM MỚI | 20:30 | Thằng Bạn | dark | Kiểu 2: Thử loại mới | M2M1
+a: dạo này mày dùng kem gì
+b: tao mới đổi sang hộp xanh tím
+a: nhìn sang ghê
+b: ừ, nhìn là nhớ liền
+a: để tao thử
+b: nhớ đọc kỹ hướng dẫn trên hộp nha
+-- meme | Grey-kitten-smiling-Green-Screen-Meme.mp4 | | 0.5 | 1.6 | 1
+-- product | Kem đánh răng P/S Ultra White | Giỏ hàng ở góc trái video 👈 | kemps
+vo: Kem đánh răng P S Ultra White, hộp xanh tím dễ nhận ra. Ai đang chọn kem mới thì xem thử nha. Giỏ hàng ở góc trái video.
