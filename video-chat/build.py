@@ -33,6 +33,24 @@ def chat_html(s):
  <div style="height:120px;display:flex;align-items:center;padding:0 40px;gap:24px;border-bottom:2px solid #8883;flex:none"><div style="width:72px;height:72px;border-radius:50%;background:{out}"></div><div style="font-size:46px;font-weight:800;color:{tx}">{html.escape(s['contact'])}</div><div style="margin-left:auto;font-size:34px;color:#999">{s['time']}</div></div>
  <div style="flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:18px;padding:24px 30px">{rows}</div></div>
 <div style="position:absolute;top:1330px;left:0;right:0;text-align:center;color:#fff;font-size:56px;font-weight:900;padding:0 90px;text-wrap:balance;line-height:1.25">{html.escape(s['caption'])}</div></body></html>"""
+
+TH={"pink":("#e0457b","#ffeef5"),"purple":("#7b4dff","#f1ecff"),"mint":("#0f9d78","#e6faf3"),"blue":("#2f6bff","#e8f0ff"),"indigo":("#4b3fd1","#ecebff")}
+ICO={"heart":'<path d="M12 21s-7-4.6-9.3-9C1 8.6 3 5 6.4 5c2 0 3.600 1.100 4.600 2.700C12 6.100 13.600 5 15.600 5 19 5 21 8.600 19.300 12 17 16.400 12 21 12 21z"/>',
+"cmt":'<path d="M4 5h16v11H9l-5 4z"/>',"rep":'<path d="M5 9l4-4v3h8v4M19 15l-4 4v-3H7v-4"/>',"send":'<path d="M3 11l18-8-8 18-2-8z"/>'}
+def ico(n): return f'<svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="#8a8a90" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">{ICO[n]}</svg>'
+def av(name,acc,size):
+    return f'<div style="width:{size}px;height:{size}px;border-radius:50%;background:{acc};color:#fff;font-weight:900;font-size:{int(size*.5)}px;display:flex;align-items:center;justify-content:center;flex:none">{html.escape(name[:1].upper())}</div>'
+def thread_html(s):
+    acc,tint=TH.get(s.get("theme"),TH["pink"]); meta=s["meta"]; post="";pm=None;cm=""
+    for j,(k,t) in enumerate(s["msgs"]):
+        m=meta[j]
+        if m["kind"]=="post": pm=m; post+=f'<div style="margin-top:6px">{html.escape(t)}</div>'
+        else: cm+=f'<div style="background:{tint};border-radius:40px;padding:16px 26px;flex:none;box-shadow:0 10px 30px #0004"><div style="display:flex;align-items:center;gap:18px">{av(m["user"],acc,52)}<div style="font-size:32px;font-weight:800;color:#222">{html.escape(m["user"])}</div></div><div style="font-size:38px;line-height:1.25;color:#222;margin-top:6px">{html.escape(t)}</div></div>'
+    img=f'<img src="{imgsrc(pm["img"])}" style="width:100%;height:170px;object-fit:cover;object-position:center 35%;border-radius:24px;margin-top:14px;display:block">' if pm and pm.get("img") else ""
+    card=f'<div style="background:#fff;border-radius:48px;padding:22px 30px;flex:none;box-shadow:0 16px 50px #0006"><div style="display:flex;align-items:center;gap:20px">{av(pm["user"],acc,70)}<div style="font-size:38px;font-weight:800;color:#111">{html.escape(pm["user"])}</div><div style="margin-left:auto;font-size:32px;color:#999">2 giờ</div></div><div style="font-size:38px;line-height:1.25;color:#222;margin-top:8px">{post}</div>{img}<div style="margin-top:12px;display:flex;gap:40px">{ico("heart")}{ico("cmt")}{ico("rep")}{ico("send")}</div></div>'
+    return f"""<html><body style="background:#9a1427">{BASE}{snow()}
+<div style="position:absolute;top:135px;left:0;right:140px;text-align:center;color:#fff;font-weight:900;font-size:46px;line-height:1.2;padding:0 70px">{html.escape(s.get('poster',''))}</div>
+<div style="position:absolute;top:262px;left:60px;width:880px;height:1178px;display:flex;flex-direction:column;gap:18px;overflow:hidden">{card}{cm}</div></body></html>"""
 def prod_html(s):
     return f"""<html><body style="background:#9a1427">{BASE}{snow()}
 <div style="position:absolute;top:170px;left:100px;width:760px;height:880px;background:#fff;border-radius:60px;padding:24px;box-shadow:0 20px 60px #0007"><img src="{imgsrc(s['img'].split('.')[0])}" style="width:100%;height:100%;object-fit:cover;object-position:center;border-radius:40px"></div>
@@ -108,7 +126,7 @@ def chat_scene(i,s,vid):
     for j,(k,txt) in enumerate(s["msgs"]):
         sub=dict(s); sub["msgs"]=s["msgs"][:j+1]
         png=f"audio/{vid}_{i}_{j}.png"
-        open("tmp.html","w").write(chat_html(sub)); PG.goto("file://"+os.path.abspath("tmp.html")); PG.wait_for_timeout(250); PG.screenshot(path=png)
+        open("tmp.html","w").write((thread_html if s.get('thread') else chat_html)(sub)); PG.goto("file://"+os.path.abspath("tmp.html")); PG.wait_for_timeout(250); PG.screenshot(path=png)
         sfxs.append((t,"img" if txt.startswith("IMG:") else k))
         if txt.startswith("IMG:"):
             wavs.append("audio/_s10.wav"); d=1.0
