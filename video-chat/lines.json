@@ -1,37 +1,37 @@
 [
  {
-  "key": "th1_gaubong_0_0",
-  "voice": "Ngọc Huyền",
-  "text": "tao mới mua con thỏ bông này về ôm ngủ"
- },
- {
-  "key": "th1_gaubong_0_1",
-  "voice": "Ngọc Huyền",
-  "text": "mặt nó nhìn như vừa bị cuộc đời phản bội"
- },
- {
-  "key": "th1_gaubong_0_2",
-  "voice": "Ngọc Huyền",
-  "text": "nằm cạnh nó tự nhiên thấy hai đứa cùng cảnh ngộ"
- },
- {
-  "key": "th1_gaubong_0_3",
-  "voice": "Ngọc Huyền",
-  "text": "đứa nào đang thất tình mua đi, có đồng minh rồi"
- },
- {
-  "key": "th1_gaubong_0_4",
-  "voice": "Phạm Tuyên",
-  "text": "mặt nó còn ổn định hơn cuộc đời tao"
- },
- {
-  "key": "th1_gaubong_0_5",
+  "key": "th2_banchai_0_0",
   "voice": "Trúc Ly",
-  "text": "tặng người yêu được không, hay tặng xong chia tay"
+  "text": "tao vừa nhận ra túi đi chơi thiếu một thứ"
  },
  {
-  "key": "th1_gaubong_2_vo",
+  "key": "th2_banchai_0_1",
+  "voice": "Trúc Ly",
+  "text": "cây bàn chải màu tím này nhỏ xíu, nhìn cũng cưng"
+ },
+ {
+  "key": "th2_banchai_0_2",
+  "voice": "Trúc Ly",
+  "text": "đầu nhỏ, thân cong, bỏ túi khá tiện"
+ },
+ {
+  "key": "th2_banchai_0_3",
+  "voice": "Trúc Ly",
+  "text": "đi chơi cả ngày mà quên cái này thì ráng chịu nha"
+ },
+ {
+  "key": "th2_banchai_0_4",
+  "voice": "Phạm Tuyên",
+  "text": "đi du lịch tao mang cả vali, thiếu mỗi bàn chải"
+ },
+ {
+  "key": "th2_banchai_0_5",
   "voice": "Ngọc Huyền",
-  "text": "Con thỏ hồng mặt bất cần đời, ôm ngủ hay tặng người yêu đều hợp. Giỏ hàng ở góc trái video nha."
+  "text": "nhỏ vậy nhét túi xách hợp lý phết"
+ },
+ {
+  "key": "th2_banchai_2_vo",
+  "voice": "Ngọc Huyền",
+  "text": "Bàn chải tím đầu nhỏ thân cong, gọn gàng để mang theo mỗi chuyến đi. Giỏ hàng ở góc trái video nha."
  }
 ]
