@@ -1,20 +1,20 @@
 == ban3_boxer | Quần lót boxer nữ cotton
 -- cover | Những kiểu mặc đồ lót // của hội con gái
 -- chat | ĐỒ LÓT KIỂU CŨ | 21:30 | Nhỏ Bạn | light | Kiểu 1: Chán đồ lót kiểu cũ | F1F2
-a: tao mặc đồ lót kiểu cũ hoài thấy hơi khó chịu
+a: tao muốn đổi đồ lót, kiểu cũ chán rồi
 b: IMG:boxer
-b: thử boxer nữ chưa
-a: boxer mà nhìn như đồ con trai
-b: dáng ngắn, mặc rộng rãi hơn nhiều
-a: thật hả
+a: boxer nữ hả, nhìn hơi tomboy nha
+b: dáng ngắn, cotton, đơn giản mà xinh
+a: mặc kiểu này có bị trừ điểm nữ tính không
+b: {cuoi} không, ai chấm điểm mà mày lo
 -- meme | Cat-sipping-tea-green-screen.mp4 | | 0.5 | 1.6 | 1
 -- chat | MUA SET CHO ĐỠ TỐN | 21:50 | Nhỏ Bạn | dark | Kiểu 2: Vì sao nên mua cả set | F2F1
-a: mua một cái thì lười giặt lắm
-b: nên mua cả set
-a: mua cả set có đắt không
-b: mua set thì mỗi ngày một cái, khỏi lo hết đồ thay
-a: nghe cũng có lý đó
-b: mà nhớ chọn đúng size nha
+a: tao định mua một cái mặc thử thôi
+b: mua cả set đi, đỡ phải nghĩ
+a: tao đâu có nhiều đồ lót mà cần set
+b: mỗi ngày một cái, khỏi cãi nhau với giỏ đồ chưa giặt
+a: mày hiểu tao quá
+b: {cuoi} nhớ chọn đúng size, đừng ráng chui vào
 -- meme | Sneaky-cat-green-screen.mp4 | | 0.5 | 1.6 | 1
 -- product | Set quần lót boxer nữ cotton | Giỏ hàng ở góc trái video 👈 | boxer
 vo: Set quần lót boxer nữ cotton, dáng ngắn, mặc rộng rãi dễ chịu. Mua cả set để mỗi ngày một cái. Nhớ chọn đúng size nha. Giỏ hàng ở góc trái video.

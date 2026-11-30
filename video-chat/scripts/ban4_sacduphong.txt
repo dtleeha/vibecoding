@@ -1,20 +1,20 @@
 == ban4_sacduphong | Sạc dự phòng Ugreen
 -- cover | Những kiểu hết pin // của hội hay quên sạc
 -- chat | ĐI CONCERT | 19:20 | Thằng Bạn | dark | Kiểu 1: Điện thoại còn 5 phần trăm | M1M2
-a: tao đi concert mà điện thoại còn năm phần trăm
+a: đi concert mà điện thoại tao còn năm phần trăm
 b: IMG:sacugreen
-b: sạc dự phòng đâu, mang theo chưa
-a: quên mang rồi
-b: vậy ai chụp hình cho mày
-a: tao tính mượn điện thoại người ngồi kế bên
+a: mười nghìn mAh hả, mày mang theo luôn à
+b: ừ, tao đi xem ca sĩ, không đi cầu nguyện
+a: tao vẫn còn hy vọng mà
+b: {cuoi} hy vọng không có cổng sạc đâu bạn
 -- meme | Shocked-cat-looking-at-phone-Green-Screen.mp4 | | 0.5 | 1.6 | 1
--- chat | CHỌN SẠC DỰ PHÒNG | 19:45 | Nhỏ Bạn | light | Kiểu 2: Hỏi nên mua loại nào | F1F2
-a: tao định mua sạc dự phòng, mua loại nào
-b: mua cái nhỏ gọn, bỏ túi được
-a: nhiều hãng quá, chọn không nổi
-b: tao thấy nhiều người hay nhắc Ugreen
-a: loại mười nghìn mAh hả
-b: ừ, mang đi chơi hay đi làm đều tiện
+-- chat | HẾT PIN GIỮA ĐƯỜNG | 19:45 | Nhỏ Bạn | light | Kiểu 2: Hết pin giữa đường | F1F2
+a: tao đang gọi xe thì điện thoại tắt nguồn
+b: sạc dự phòng đâu
+a: ở nhà, đang nằm trên giường
+b: hai đứa mày yêu xa hả
+a: tao hứa lần sau sẽ mang theo
+b: {cuoi} hứa thì hứa, giờ đi bộ về đi
 -- meme | Lucky-Me-Green-Screen-Meme-.mp4 | | 0.5 | 1.6 | 1
 -- product | Sạc dự phòng Ugreen 10000mAh | Giỏ hàng ở góc trái video 👈 | sacugreen
 vo: Sạc dự phòng Ugreen mười nghìn mAh, nhỏ gọn bỏ túi mang đi đâu cũng tiện. Đi chơi, đi làm hay đi concert đều có thể mang theo. Giỏ hàng ở góc trái video nha.

@@ -1,21 +1,20 @@
 == ban1_gaubong | Gấu bông thỏ hồng
 -- cover | Ai 1 mình thì mua // ai 2 mình thì mua tặng ny
 -- chat | MUA GÌ TẶNG NY | 21:10 | Thằng Bạn | dark | Kiểu 1: Hỏi quà sinh nhật cho người yêu | M1M2
-a: sắp sinh nhật ny tao mà chưa biết mua gì
+a: sinh nhật ny tao, ngân sách ít mà áp lực nhiều
 b: IMG:gaubong
-b: mày mua con này đi
-a: gấu bông nhà tao có đầy rồi
-b: con này mặt bất cần đời
-a: ủa là sao
-b: nhìn nó là thấy cười xỉu
+a: con thỏ gì mà mặt như chủ nợ vậy
+b: tặng ny đi, khỏi cần viết thiệp
+a: sao lại khỏi
+b: {cuoi} nhìn mặt nó là biết mày hết tiền
 -- meme | Cat-laughing-Green-Screen-Meme.mp4 | | 0.5 | 1.6 | 1
 -- chat | AI CHƯA CÓ NY | 22:30 | Nhỏ Bạn | light | Kiểu 2: Dành cho người chưa có người yêu | F1F2
-a: tao chưa có ny, mua gấu bông làm gì
-b: mua về nằm kế bên
-a: nằm kế bên làm gì
-b: ôm đi ngủ chứ làm gì
-a: nó có nói gì với tao đâu
-b: ít ra nó không seen tin nhắn
+a: tao độc thân, mua gấu bông có hơi buồn không
+b: không, mua đi, có bạn cùng phòng
+a: ít nhất nó biết an ủi tao chứ
+b: nó biết, nhưng không biết nói
+a: thế cũng được, miễn nó không phán xét
+b: {cuoi} yên tâm, nó còn thấy mày đáng thương hơn
 -- meme | Depressed-cat-Green-Screen-Meme-.mp4 | | 0.5 | 1.6 | 1
 -- product | Gấu bông thỏ hồng mặt bất cần đời | Giỏ hàng ở góc trái video 👈 | gaubong
 vo: Con thỏ hồng mặt bất cần đời này, nhìn là muốn ôm liền. Ai có người yêu thì mua tặng, ai chưa có thì mua về nằm kế bên. Giỏ hàng ở góc trái video nha.

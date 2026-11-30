@@ -1,20 +1,20 @@
 == ban2_banchai | Bàn chải đầu nhỏ
 -- cover | Những kiểu đánh răng // của hội ăn xong là kẹt
 -- chat | ĂN XONG LÀ KẸT | 20:15 | Nhỏ Bạn | light | Kiểu 1: Đi ăn lẩu về | F2F1
-a: tao mới ăn lẩu về, giờ kẹt đồ ăn trong răng
+a: ăn lẩu xong, răng tao thành khu chung cư
 b: IMG:banchai
-b: thử cây này chưa
-a: bàn chải gì mà đầu nhỏ xíu
-b: nhỏ mới len vào chỗ khó
-a: nghe cũng có lý
+a: bàn chải gì mà đầu bé như cây tăm vậy
+b: nhỏ gọn, len được vào mấy chỗ khó
+a: thế cây cũ của tao là gì
+b: {cuoi} cây lau nhà phiên bản nha khoa
 -- meme | Shocked-cat-looking-at-phone-Green-Screen.mp4 | | 0.5 | 1.6 | 1
--- chat | ĐẦU NHỎ HƠN THƯỜNG | 20:40 | Thằng Bạn | dark | Kiểu 2: Hỏi vì sao nên mua | M2M1
-a: cây này khác bàn chải thường chỗ nào
-b: đầu nhỏ, thân cong
-a: để làm gì
-b: để chải mấy chỗ bàn chải to chịu thua
-a: nghe cũng hợp lý đó
-b: nhỏ gọn, bỏ túi mang đi chơi luôn
+-- chat | ĐẦU NHỎ HƠN THƯỜNG | 20:40 | Thằng Bạn | dark | Kiểu 2: Mang theo đi chơi | M2M1
+a: tao định bỏ cây này vào túi đi chơi
+b: chuẩn, nhỏ gọn, thân cong nữa
+a: lỡ quên mang thì sao
+b: thì ăn xong nhớ cười mím môi
+a: sao phải mím môi
+b: {cuoi} để rau trong răng khỏi lên hình
 -- meme | Cat-sipping-tea-green-screen.mp4 | | 0.5 | 1.6 | 1
 -- product | Bàn chải đầu nhỏ Heart Moon | Giỏ hàng ở góc trái video 👈 | banchai
 vo: Bàn chải đầu nhỏ, thân cong, nhỏ gọn để bỏ túi đi chơi. Ai hay bị kẹt đồ ăn thì thử xem sao. Giỏ hàng ở góc trái video nha.
