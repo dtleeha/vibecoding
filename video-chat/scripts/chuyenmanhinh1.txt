@@ -1,25 +1,25 @@
 == chuyenmanhinh1 | Những kiểu nhắn tin phũ không tưởng
 -- cover | Những kiểu nhắn tin // phũ không tưởng
 -- chat | BẠN THÂN MƯỢN TIỀN | 21:05 | Nhỏ bạn thân | dark | Kiểu 1: Bạn thân nhớ ơn rất lâu | F2F1
-b: Ê mày còn nhớ hồi tao giúp mày lúc khó khăn ko
-a: Nhớ chứ, cảm động ghê
-b: Giờ tao khó khăn, cho tao mượn một củ dc ko
+b: {pop} Ê mày còn nhớ hồi tao giúp mày lúc khó khăn ko
+a: {vui} Nhớ chứ, cảm động ghê
+b: {dang} Giờ tao khó khăn, cho tao mượn một củ dc ko
 a: {wow} Được
-b: Thật á
+b: {pop} Thật á
 a: {cuoi} Ừ tao sẽ nhớ ơn mày thêm lần nữa
 -- meme | Depressed-cat-Green-Screen-Meme-.mp4 | | 0.5 | 1.6 | 1
 -- chat | NHẮN NHẦM NGƯỜI | 23:40 | Anh Yêu | light | Kiểu 2: Nhớ người yêu nhầm số | M2F1
-b: Anh ơiii em nhớ anh quá
-a: Ai đấy em
-b: Anh đừng giả vờ nữa
+b: {vui} Anh ơiii em nhớ anh quá
+a: {pop} Ai đấy em
+b: {dang} Anh đừng giả vờ nữa
 a: {wow} Tôi là chủ nhà
-b: ?
+b: {khoc} ?
 a: {cuoi} Mà em nhớ anh nào thì nhớ, tiền nhà tháng này chưa đóng nhé
 -- meme | Shocked-cat-looking-at-phone-Green-Screen.mp4 | | 0.5 | 1.6 | 1
 -- chat | NGƯỜI YÊU VÔ ĐIỀU KIỆN | 22:15 | Anh Yêu | dark | Kiểu 3: Yêu vô điều kiện, nợ thì có hạn | M1F1
-b: Nếu em thất nghiệp, anh có bỏ em không
-a: Không bao giờ
-b: Nếu em hết tiền thì sao
-a: Anh vẫn ở bên
+b: {pop} Nếu em thất nghiệp, anh có bỏ em không
+a: {vui} Không bao giờ
+b: {pop} Nếu em hết tiền thì sao
+a: {vui} Anh vẫn ở bên
 b: {cuoi} Trời ơi anh tốt quá
 a: {wow} Ừ mà nhớ trả anh ba triệu trước thứ Sáu nhé

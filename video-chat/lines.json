@@ -1,97 +1,97 @@
 [
  {
-  "key": "chuyenmanhinh1_0_vo",
+  "key": "chuyenmanhinh2_0_vo",
   "voice": "Ngọc Huyền",
-  "text": "Những kiểu nhắn tin , phũ không tưởng"
+  "text": "Những kiểu nhắn tin , dở khóc dở cười"
  },
  {
-  "key": "chuyenmanhinh1_1_0",
-  "voice": "Ngọc Huyền",
-  "text": "Ê mày còn nhớ hồi tao giúp mày lúc khó khăn không"
- },
- {
-  "key": "chuyenmanhinh1_1_1",
-  "voice": "Trúc Ly",
-  "text": "Nhớ chứ, cảm động ghê"
- },
- {
-  "key": "chuyenmanhinh1_1_2",
-  "voice": "Ngọc Huyền",
-  "text": "Giờ tao khó khăn, cho tao mượn một củ được không"
- },
- {
-  "key": "chuyenmanhinh1_1_3",
-  "voice": "Trúc Ly",
-  "text": "Được"
- },
- {
-  "key": "chuyenmanhinh1_1_4",
-  "voice": "Ngọc Huyền",
-  "text": "Thật á"
- },
- {
-  "key": "chuyenmanhinh1_1_5",
-  "voice": "Trúc Ly",
-  "text": "Ừ tao sẽ nhớ ơn mày thêm lần nữa"
- },
- {
-  "key": "chuyenmanhinh1_3_0",
-  "voice": "Ngọc Huyền",
-  "text": "Anh ơiii em nhớ anh quá"
- },
- {
-  "key": "chuyenmanhinh1_3_1",
-  "voice": "Hải Đăng",
-  "text": "Ai đấy em"
- },
- {
-  "key": "chuyenmanhinh1_3_2",
-  "voice": "Ngọc Huyền",
-  "text": "Anh đừng giả vờ nữa"
- },
- {
-  "key": "chuyenmanhinh1_3_3",
-  "voice": "Hải Đăng",
-  "text": "Tôi là chủ nhà"
- },
- {
-  "key": "chuyenmanhinh1_3_4",
-  "voice": "Ngọc Huyền",
-  "text": "hả"
- },
- {
-  "key": "chuyenmanhinh1_3_5",
-  "voice": "Hải Đăng",
-  "text": "Mà em nhớ anh nào thì nhớ, tiền nhà tháng này chưa đóng nhé"
- },
- {
-  "key": "chuyenmanhinh1_5_0",
-  "voice": "Ngọc Huyền",
-  "text": "Nếu em thất nghiệp, anh có bỏ em không"
- },
- {
-  "key": "chuyenmanhinh1_5_1",
+  "key": "chuyenmanhinh2_1_0",
   "voice": "Phạm Tuyên",
-  "text": "Không bao giờ"
+  "text": "Em ơi tối nay đi chơi không"
  },
  {
-  "key": "chuyenmanhinh1_5_2",
-  "voice": "Ngọc Huyền",
-  "text": "Nếu em hết tiền thì sao"
+  "key": "chuyenmanhinh2_1_1",
+  "voice": "Trúc Ly",
+  "text": "Mẹ đây con"
  },
  {
-  "key": "chuyenmanhinh1_5_3",
+  "key": "chuyenmanhinh2_1_2",
   "voice": "Phạm Tuyên",
-  "text": "Anh vẫn ở bên"
+  "text": "Dạ cháu chào cô ạ"
  },
  {
-  "key": "chuyenmanhinh1_5_4",
-  "voice": "Ngọc Huyền",
-  "text": "Trời ơi anh tốt quá"
+  "key": "chuyenmanhinh2_1_3",
+  "voice": "Trúc Ly",
+  "text": "Ừ con, nó đang ngủ"
  },
  {
-  "key": "chuyenmanhinh1_5_5",
+  "key": "chuyenmanhinh2_1_4",
   "voice": "Phạm Tuyên",
-  "text": "Ừ mà nhớ trả anh ba triệu trước thứ Sáu nhé"
+  "text": "Dạ khi nào em dậy cô bảo em nhắn tin cháu nha"
+ },
+ {
+  "key": "chuyenmanhinh2_1_5",
+  "voice": "Trúc Ly",
+  "text": "Thôi khỏi con, cô tìm người khác cho con nhé"
+ },
+ {
+  "key": "chuyenmanhinh2_3_0",
+  "voice": "Ngọc Huyền",
+  "text": "Anh ơi em vừa bị trừ hai triệu"
+ },
+ {
+  "key": "chuyenmanhinh2_3_1",
+  "voice": "Hải Đăng",
+  "text": "Anh kiểm tra rồi"
+ },
+ {
+  "key": "chuyenmanhinh2_3_2",
+  "voice": "Ngọc Huyền",
+  "text": "Ngân hàng lỗi hả anh"
+ },
+ {
+  "key": "chuyenmanhinh2_3_3",
+  "voice": "Hải Đăng",
+  "text": "Không em, em chuyển cho anh lúc hai giờ sáng"
+ },
+ {
+  "key": "chuyenmanhinh2_3_4",
+  "voice": "Ngọc Huyền",
+  "text": "Ơ em có nhớ gì đâu"
+ },
+ {
+  "key": "chuyenmanhinh2_3_5",
+  "voice": "Hải Đăng",
+  "text": "Nội dung ghi Anh xứng đáng"
+ },
+ {
+  "key": "chuyenmanhinh2_5_0",
+  "voice": "Trúc Ly",
+  "text": "Sếp ơi em muốn xin tăng lương ạ"
+ },
+ {
+  "key": "chuyenmanhinh2_5_1",
+  "voice": "Phạm Tuyên",
+  "text": "Em thấy mình xứng đáng à"
+ },
+ {
+  "key": "chuyenmanhinh2_5_2",
+  "voice": "Trúc Ly",
+  "text": "Dạ em hay ở lại muộn lắm ạ"
+ },
+ {
+  "key": "chuyenmanhinh2_5_3",
+  "voice": "Phạm Tuyên",
+  "text": "Sao lại ở muộn"
+ },
+ {
+  "key": "chuyenmanhinh2_5_4",
+  "voice": "Trúc Ly",
+  "text": "Dạ tại em không muốn về nhà"
+ },
+ {
+  "key": "chuyenmanhinh2_5_5",
+  "voice": "Phạm Tuyên",
+  "text": "Thế sếp tăng lương để em có tiền về nhà nhé"
  }
 ]

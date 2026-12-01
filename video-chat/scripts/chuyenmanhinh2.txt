@@ -1,0 +1,25 @@
+== chuyenmanhinh2 | Những kiểu nhắn tin dở khóc dở cười
+-- cover | Những kiểu nhắn tin // dở khóc dở cười
+-- chat | MẸ NGƯỜI YÊU TRẢ LỜI | 20:30 | Em Yêu | light | Kiểu 1: Mẹ người yêu trả lời hộ | F2M1
+b: {pop} Em ơi tối nay đi chơi ko
+a: {wow} Mẹ đây con
+b: {dang} Dạ cháu chào cô ạ
+a: {vui} Ừ con, nó đang ngủ
+b: {pop} Dạ khi nào em dậy cô bảo em nt cháu nha
+a: {cuoi} Thôi khỏi con, cô tìm người khác cho con nhé
+-- meme | Cat-laughing-Green-Screen-Meme.mp4 | | 0.5 | 1.6 | 1
+-- chat | TIỀN ĐI ĐÂU KHÔNG BIẾT | 07:50 | Anh Minh | dark | Kiểu 2: Tiền mất mà không nhớ | M2F1
+b: {pop} Anh ơi em vừa bị trừ hai triệu
+a: {vui} Anh kiểm tra rồi
+b: {pop} Ngân hàng lỗi hả anh
+a: {wow} Không em, em chuyển cho anh lúc hai giờ sáng
+b: {khoc} Ơ em có nhớ gì đâu
+a: {cuoi} Nội dung ghi Anh xứng đáng
+-- meme | Cat-sipping-tea-green-screen.mp4 | | 0.5 | 1.6 | 1
+-- chat | XIN TĂNG LƯƠNG | 17:45 | Sếp Tổng | light | Kiểu 3: Xin tăng lương kiểu mới | M1F2
+b: {pop} Sếp ơi em muốn xin tăng lương ạ
+a: {dang} Em thấy mình xứng đáng à
+b: {vui} Dạ em hay ở lại muộn lắm ạ
+a: {pop} Sao lại ở muộn
+b: {khoc} Dạ tại em không muốn về nhà
+a: {cuoi} Thế sếp tăng lương để em có tiền về nhà nhé

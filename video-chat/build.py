@@ -103,7 +103,7 @@ def say(text,spk,out,key=None):
     w.close()
     sh(f"ffmpeg -y -loglevel error -i audio/_raw.wav -af '{VF[spk]}' -ar 44100 -ac 1 {out}")
 def mksfx():
-    if os.path.exists("audio/sfx_wow.wav"): return
+    if os.path.exists("audio/sfx_dang.wav"): return
     G=lambda e,d,o: sh(f"ffmpeg -y -loglevel error -f lavfi -i \"aevalsrc='{e}':d={d}:s=44100\" -ac 1 audio/{o}.wav")
     G("0.55*sin(2*PI*1046*t)*exp(-14*t)+0.45*sin(2*PI*1568*max(t-0.08,0))*exp(-14*max(t-0.08,0))*gte(t,0.08)",0.35,"sfx_in")
     G("0.6*sin(2*PI*(450+1500*t)*t)*exp(-16*t)",0.22,"sfx_out")
@@ -113,6 +113,10 @@ def mksfx():
     G("(0.45*sin(2*PI*260*t)+0.3*sin(2*PI*520*t)+0.25*(2*random(0)-1))*gt(sin(2*PI*5*t),0)*exp(-2.5*t)*sin(PI*mod(t*5,1))",0.95,"sfx_cuoi")
     G("(0.5*sin(2*PI*(520-120*t)*t+4*sin(2*PI*6*t))+0.2*sin(4*PI*(520-120*t)*t))*sin(PI*min(t/1.1,1))",1.1,"sfx_khoc")
     G("0.5*sin(2*PI*(420-90*mod(t,0.35))*t+2*sin(2*PI*10*t))*sin(PI*mod(t,0.35)/0.35)",0.7,"sfx_meu")
+    # thêm: vui (arpeggio vui tai), pop (bụp nhỏ), dang (đánh nhịp kịch tính)
+    G("0.5*(sin(2*PI*523*t)*between(t,0,0.12)+sin(2*PI*659*t)*between(t,0.12,0.24)+sin(2*PI*784*t)*gte(t,0.24))*exp(-4*t)",0.6,"sfx_vui")
+    G("0.7*sin(2*PI*(900-3000*t)*t)*exp(-30*t)",0.15,"sfx_pop")
+    G("0.8*sin(2*PI*70*t)*exp(-8*t)+0.3*(2*random(0)-1)*exp(-30*t)",0.6,"sfx_dang")
 
 def chat_scene(i,s,vid):
     segs=[];wavs=[];lines=[];t=0.0
@@ -137,7 +141,7 @@ def chat_scene(i,s,vid):
             gap="audio/_s06.wav" if j==n-1 else "audio/_s035.wav"
             wavs+= ["audio/_s012.wav",a,gap]; d=dur(a)+0.12+(0.6 if j==n-1 else GAP)
             lines.append((t+0.12,t+0.12+dur(a),txt))
-            if j in s.get("emo",{}): sfxs.append((t+0.12+dur(a)+0.05,s["emo"][j]))
+            sfxs.append((t+0.12+dur(a)+0.05,s.get("emo",{}).get(j,"in" if k=="in" else "out")))
         if j==0: d+=0.3
         segs.append((png,d)); t+=d if j>0 else d-0.3
     open("audio/_l.txt","w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in wavs))
