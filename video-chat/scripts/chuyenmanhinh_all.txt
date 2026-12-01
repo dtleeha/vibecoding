@@ -136,9 +136,9 @@ a: Thế mai lên công ty nghỉ nhé em
 -- chat | THANG MÁY HỎNG | 19:00 | Shipper | dark | Kiểu 2: Shipper lên tầng hai mươi | M2F1
 b: Anh ơi đơn em tới chưa
 a: Em đang tới ạ
-b: Anh lên tầng hai mươi giúp em nha
+b: Anh lên tầng hai mươi nha
 a: Dạ thang máy hỏng ạ
-b: Anh leo bộ nha, tiện mang hai ly trà sữa tầng mười chín luôn
+b: Anh leo bộ nha, tiện mang hai ly trà sữa tầng mười chín
 a: Em giao hàng chứ đâu làm xe ôm cầu thang chị
 -- meme | Cat-with-a-drill-Green-Screen-Meme.mp4 | | 0.5 | 1.6 | 1
 -- chat | ĐƯỢC NGHỈ LÀM | 18:20 | Đồng nghiệp | light | Kiểu 3: Nghỉ đi làm, không nghỉ làm | M1M2
