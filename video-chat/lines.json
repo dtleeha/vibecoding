@@ -67,7 +67,7 @@
  {
   "key": "chuyenmanhinh1_5_0",
   "voice": "Ngọc Huyền",
-  "text": "Nếu một ngày em thất nghiệp, anh có bỏ em không"
+  "text": "Nếu em thất nghiệp, anh có bỏ em không"
  },
  {
   "key": "chuyenmanhinh1_5_1",
@@ -87,20 +87,10 @@
  {
   "key": "chuyenmanhinh1_5_4",
   "voice": "Ngọc Huyền",
-  "text": "Nếu em không còn gì hết"
- },
- {
-  "key": "chuyenmanhinh1_5_5",
-  "voice": "Phạm Tuyên",
-  "text": "Anh vẫn yêu em"
- },
- {
-  "key": "chuyenmanhinh1_5_6",
-  "voice": "Ngọc Huyền",
   "text": "Trời ơi anh tốt quá"
  },
  {
-  "key": "chuyenmanhinh1_5_7",
+  "key": "chuyenmanhinh1_5_5",
   "voice": "Phạm Tuyên",
   "text": "Ừ mà nhớ trả anh ba triệu trước thứ Sáu nhé"
  }

@@ -17,11 +17,9 @@ b: ?
 a: {cuoi} Mà em nhớ anh nào thì nhớ, tiền nhà tháng này chưa đóng nhé
 -- meme | Shocked-cat-looking-at-phone-Green-Screen.mp4 | | 0.5 | 1.6 | 1
 -- chat | NGƯỜI YÊU VÔ ĐIỀU KIỆN | 22:15 | Anh Yêu | dark | Kiểu 3: Yêu vô điều kiện, nợ thì có hạn | M1F1
-b: Nếu một ngày em thất nghiệp, anh có bỏ em không
+b: Nếu em thất nghiệp, anh có bỏ em không
 a: Không bao giờ
 b: Nếu em hết tiền thì sao
 a: Anh vẫn ở bên
-b: Nếu em không còn gì hết
-a: Anh vẫn yêu em
 b: {cuoi} Trời ơi anh tốt quá
 a: {wow} Ừ mà nhớ trả anh ba triệu trước thứ Sáu nhé
