@@ -1,7 +1,9 @@
 import json,re
 NORM=[("???","hả hả hả"),("...",""),("45cm","bốn lăm xăng ti mét"),("cm"," xăng ti mét"),("P/S","P S"),("mAh","mili am pe giờ"),("Ugreen","Yu grin")]
+SLANG=[("ko","không"),("k","không"),("dc","được"),("đc","được"),("r","rồi"),("j","gì"),("nt","nhắn tin"),("nyc","người yêu cũ"),("z","vậy"),("vcl","trời ơi"),("vl","quá trời")]
 def norm(t):
     for a,b in NORM: t=t.replace(a,b)
+    for a,b in SLANG: t=re.sub(r"(?<![\wÀ-ỹ])"+a+r"(?![\wÀ-ỹ])",b,t)
     t=t.strip()
     return 'hả' if re.fullmatch(r'\?+',t) else t
 def load_script(path):

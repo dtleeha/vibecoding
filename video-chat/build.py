@@ -4,6 +4,7 @@ from playwright.sync_api import sync_playwright
 W,H=1080,1920
 SPEED=float(os.environ.get("VOICE_SPEED","1.3"))
 TRIM=os.environ.get("TRIM","0")=="1"; GAP=float(os.environ.get("CHAT_GAP","0.35"))
+ALL=os.environ.get("SHOW_ALL","1")=="1"  # 1 = hiện hết tin nhắn ngay từ đầu cảnh chat
 TRIMF="silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse," if TRIM else ""
 FONT="'Inter','DejaVu Sans',sans-serif"
 def sh(c): subprocess.run(c,shell=True,check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
@@ -124,10 +125,11 @@ def chat_scene(i,s,vid):
     wavs.append("audio/_s03.wav"); t=0.3
     n=len(s["msgs"])
     for j,(k,txt) in enumerate(s["msgs"]):
-        sub=dict(s); sub["msgs"]=s["msgs"][:j+1]
-        png=f"audio/{vid}_{i}_{j}.png"
-        open("tmp.html","w").write((thread_html if s.get('thread') else chat_html)(sub)); PG.goto("file://"+os.path.abspath("tmp.html")); PG.wait_for_timeout(250); PG.screenshot(path=png)
-        sfxs.append((t,"img" if txt.startswith("IMG:") else k))
+        sub=dict(s); sub["msgs"]=s["msgs"] if ALL else s["msgs"][:j+1]
+        png=f"audio/{vid}_{i}_all.png" if ALL else f"audio/{vid}_{i}_{j}.png"
+        if not (ALL and j>0):
+            open("tmp.html","w").write((thread_html if s.get('thread') else chat_html)(sub)); PG.goto("file://"+os.path.abspath("tmp.html")); PG.wait_for_timeout(250); PG.screenshot(path=png)
+        if not ALL: sfxs.append((t,"img" if txt.startswith("IMG:") else k))
         if txt.startswith("IMG:"):
             wavs.append("audio/_s10.wav"); d=1.0
         else:
@@ -142,10 +144,11 @@ def chat_scene(i,s,vid):
     a=f"audio/{vid}_{i}.wav"
     sh(f"ffmpeg -y -loglevel error -f concat -safe 0 -i audio/_l.txt -c copy audio/{vid}_{i}_v.wav")
     tot=dur(f"audio/{vid}_{i}_v.wav")
+    if not sfxs: sh(f"cp audio/{vid}_{i}_v.wav {a}")
     ins=" ".join(f"-i audio/sfx_{ n_ }.wav" for _,n_ in sfxs)
     fc="".join(f"[{q+1}:a]adelay={int(tt*1000)}|{int(tt*1000)},volume={0.4 if _n in ("in","out","img") else 0.6}[x{q}];" for q,(tt,_n) in enumerate(sfxs))
     fc+="[0:a]"+"".join(f"[x{q}]" for q in range(len(sfxs)))+f"amix=inputs={len(sfxs)+1}:normalize=0:duration=first[sx]"
-    sh(f"ffmpeg -y -loglevel error -i audio/{vid}_{i}_v.wav {ins} -filter_complex \"{fc}\" -map '[sx]' -ar 44100 -ac 1 {a}")
+    if sfxs: sh(f"ffmpeg -y -loglevel error -i audio/{vid}_{i}_v.wav {ins} -filter_complex \"{fc}\" -map '[sx]' -ar 44100 -ac 1 {a}")
     mp=[]
     for j,(png,d) in enumerate(segs):
         o=f"audio/{vid}_{i}_{j}.mp4"
