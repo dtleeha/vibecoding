@@ -141,7 +141,8 @@ def chat_scene(i,s,vid):
             gap="audio/_s06.wav" if j==n-1 else "audio/_s035.wav"
             wavs+= ["audio/_s012.wav",a,gap]; d=dur(a)+0.12+(0.6 if j==n-1 else GAP)
             lines.append((t+0.12,t+0.12+dur(a),txt))
-            sfxs.append((t+0.12+dur(a)+0.05,s.get("emo",{}).get(j,"in" if k=="in" else "out")))
+            auto="cuoi" if j==n-1 else ("wow" if j==n-2 and n>=5 else ("pop" if j==0 else ["vui","dang","pop"][j%3]))
+            sfxs.append((t+0.12+dur(a)+0.05,s.get("emo",{}).get(j,auto)))
         if j==0: d+=0.3
         segs.append((png,d)); t+=d if j>0 else d-0.3
     open("audio/_l.txt","w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in wavs))

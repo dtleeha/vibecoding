@@ -1,6 +1,6 @@
 import json,re
-NORM=[("???","hả hả hả"),("...",""),("45cm","bốn lăm xăng ti mét"),("cm"," xăng ti mét"),("P/S","P S"),("mAh","mili am pe giờ"),("Ugreen","Yu grin")]
-SLANG=[("ko","không"),("k","không"),("dc","được"),("đc","được"),("r","rồi"),("j","gì"),("nt","nhắn tin"),("nyc","người yêu cũ"),("z","vậy"),("vcl","trời ơi"),("vl","quá trời")]
+NORM=[("Highlands","Hai lân"),("???","hả hả hả"),("...",""),("45cm","bốn lăm xăng ti mét"),("cm"," xăng ti mét"),("P/S","P S"),("mAh","mili am pe giờ"),("Ugreen","Yu grin")]
+SLANG=[("ko","không"),("k","không"),("dc","được"),("đc","được"),("r","rồi"),("j","gì"),("nt","nhắn tin"),("nyc","người yêu cũ"),("z","vậy"),("vcl","trời ơi"),("vl","quá trời"),("rep","trả lời"),("pass","mật khẩu"),("iu","yêu")]
 def norm(t):
     for a,b in NORM: t=t.replace(a,b)
     for a,b in SLANG: t=re.sub(r"(?<![\wÀ-ỹ])"+a+r"(?![\wÀ-ỹ])",b,t)

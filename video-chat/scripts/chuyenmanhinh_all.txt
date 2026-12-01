@@ -1,0 +1,199 @@
+== chuyenmanhinh3 | Những kiểu bạn bè - phũ hết nấc
+-- cover | Những kiểu bạn bè // phũ hết nấc
+-- chat | TIỀN CHUYỂN NHẦM | 20:10 | Thằng bạn | dark | Kiểu 1: Chuyển nhầm thì đừng đòi | M2M1
+b: Ê tao chuyển nhầm cho mày năm trăm r
+a: Ừ thấy r
+b: Chuyển lại tao nha
+a: Từ từ
+b: Từ từ là sao má
+a: Đợi tao quen với cảm giác có tiền đã
+-- meme | Monkey-Bare-Minimum-Green-Screen-Meme-.mp4 | | 0.5 | 1.6 | 1
+-- chat | BẠN THÂN CHỤP ẢNH | 16:25 | Nhỏ bạn thân | light | Kiểu 2: Ảnh đẹp nhất là ảnh nhắm mắt | F2F1
+b: Ê chụp tao tấm ảnh đẹp đẹp nha
+a: Ok đứng im
+b: Chụp chưa
+a: Rồi, gửi r đó
+b: Vcl sao toàn ảnh tao nhắm mắt thế
+a: Tao muốn lưu lại khoảnh khắc mày ko nhìn thấy tương lai
+-- meme | Sneaky-cat-green-screen.mp4 | | 0.5 | 1.6 | 1
+-- chat | ĐI NGANG QUA | 21:50 | Bạn cùng phòng | dark | Kiểu 3: Đi ngang qua hai tiếng | M1M2
+b: Ê hôm qua tao thấy mày ở Highlands với người yêu cũ đúng ko
+a: Đâu ra
+b: Tao thấy tận mắt luôn
+a: Tao đi ngang qua thôi
+b: Đi ngang qua mà ngồi hai tiếng á
+a: Tại nó gọi thêm bánh
+== chuyenmanhinh4 | Những kiểu người yêu - khó chiều hết sức
+-- cover | Những kiểu người yêu // khó chiều hết sức
+-- chat | REP CHẬM | 22:00 | Anh Yêu | light | Kiểu 1: Hôm nay rep nhanh bất thường | M1F1
+b: Anh ơiii
+a: Anh đây
+b: Nay anh rep nhanh thế
+a: Tại nhớ em
+b: Hôm qua em nhắn sao ko rep
+a: Hôm qua anh bận nhớ người khác
+-- meme | Cat-staring-down-a-cat-green-screen-.mp4 | | 0.5 | 1.6 | 1
+-- chat | TỐI NAY ĂN GÌ | 18:30 | Em Yêu | dark | Kiểu 2: Gì cũng được | F1M2
+b: Tối nay ăn gì em
+a: Gì cũng được
+b: Bún bò nha
+a: Không thích
+b: Vậy rốt cuộc em muốn ăn gì
+a: Tự hiểu đi
+-- meme | Cat-cryingwith-a-phone-meme-Green-Screen-1.mov | | 0.5 | 1.6 | 1
+-- chat | GHEN VỚI ĐIỆN THOẠI | 23:10 | Em Yêu | light | Kiểu 3: Yêu điện thoại hơn người yêu | F2M1
+b: Anh đang làm gì đấy
+a: Nằm ôm điện thoại
+b: Anh yêu điện thoại hơn em à
+a: Đâu có
+b: Thế chọn em hay điện thoại
+a: Em, nhưng em đâu có sạc được cho anh
+== chuyenmanhinh5 | Những kiểu người yêu - làm mình đứng hình
+-- cover | Những kiểu người yêu // làm mình đứng hình
+-- chat | MẬT KHẨU ĐIỆN THOẠI | 21:15 | Anh Yêu | dark | Kiểu 1: Mật khẩu là ngày sinh ai | M2F2
+b: Anh cho em pass điện thoại đi
+a: Ngày sinh em đó
+b: Trời ơi iu thế
+a: Ừ tại anh quên pass cũ r
+b: Pass cũ là gì
+a: Ngày sinh người yêu cũ
+-- meme | Nosy-Cat-Meme-Green-Screen.mp4 | | 0.5 | 1.6 | 1
+-- chat | CHIA TAY THỬ | 19:40 | Em Yêu | light | Kiểu 2: Chia tay có lịch hẹn | M1F1
+b: Em nghĩ mình chia tay đi
+a: Sao thế em
+b: Anh hết quan tâm em r
+a: Anh vẫn quan tâm mà
+b: Thế anh nhớ hôm nay ngày gì ko
+a: Nhớ, ngày em đòi chia tay, tháng nào em chả đòi một lần
+-- meme | Mu-hehehehe-Green-Screen-Meme.mp4 | | 0.5 | 1.6 | 1
+-- chat | TIN NHẮN NỬA ĐÊM | 00:20 | Anh Yêu | dark | Kiểu 3: Nhớ nhau lúc nửa đêm | M2F1
+b: Anh ngủ chưa
+a: Chưa, sao em
+b: Nhớ anh quá, ước gì giờ anh ở đây
+a: Anh dưới nhà em nè
+b: Hả thật á
+a: Ừ, xuống mở cửa đi, muỗi cắn anh sưng hết rồi
+== chuyenmanhinh6 | Những kiểu bố mẹ - biết hết mọi chuyện
+-- cover | Những kiểu bố mẹ // biết hết mọi chuyện
+-- chat | MẸ GIỮ BÍ MẬT | 20:05 | Mẹ | light | Kiểu 1: Mẹ hứa không nói ai | F1M2
+b: Mẹ ơi con kể mẹ đừng nói ai nha
+a: Ừ mẹ hứa
+b: Con bị điểm kém Toán
+a: Mẹ biết rồi
+b: Ủa sao mẹ biết
+a: Mẹ vừa gọi cô giáo hỏi, mẹ có nói ai đâu
+-- meme | Shocked-cat-looking-at-phone-Green-Screen.mp4 | | 0.5 | 1.6 | 1
+-- chat | BỐ ĐÓN CON | 15:00 | Bố | dark | Kiểu 2: Bố đi đón từ sớm | M2F2
+b: Bố ơi chiều bố đón con được không
+a: Được, mấy giờ con
+b: Năm giờ nha bố
+a: Bố đang đi rồi
+b: Ơ mới ba giờ mà bố
+a: Bố đang xin phép mẹ con, hai tiếng nữa mới được đi
+-- meme | Cat-driving-Green-Screen-Meme.mp4 | | 0.5 | 1.6 | 1
+-- chat | NHẮN NHẦM NHÓM | 23:30 | Nhóm Gia Đình | light | Kiểu 3: Nhắn nhầm nhóm gia đình | F1F2
+b: Em nhớ anh quá, tối nay anh qua em nha
+a: Con ơi, đây là nhóm gia đình
+b: ?
+a: Cả nhà đọc hết rồi
+b: Cho con xin mất tích
+a: Bố con đang đặt vé đón con về đó
+== chuyenmanhinh7 | Những kiểu nhắn nhầm - cười muốn xỉu
+-- cover | Những kiểu nhắn nhầm // cười muốn xỉu
+-- chat | NHẦM SỐ SHIPPER | 12:10 | Shipper | dark | Kiểu 1: Chó đặt nhầm đồ ăn | M2F2
+b: Anh ơi đơn em tới đâu rồi
+a: Nhà em có nuôi chó ko
+b: Có, sao anh biết
+a: Vì em đặt đồ ăn cho chó mà
+b: Ơ em đặt trà sữa mà
+a: Vậy chắc chó em đặt nhầm rồi
+-- meme | Lucky-Me-Green-Screen-Meme-.mp4 | | 0.5 | 1.6 | 1
+-- chat | NHẦM SỐ TUYỂN DỤNG | 09:20 | Số lạ | light | Kiểu 2: Gọi nhầm mà trúng tuyển | M1F1
+b: Alo anh ơi bên mình có tuyển người ko ạ
+a: Có em, em ứng tuyển vị trí nào
+b: Ơ em tưởng đây là tiệm photocopy
+a: Ko sao, em biết dùng máy tính ko
+b: Dạ biết ạ
+a: Thế thứ hai đi làm nhé, bên anh cũng chưa có máy photocopy
+-- meme | Likely-Dance-Green-Screen-Meme.mp4 | | 0.5 | 1.6 | 1
+-- chat | BÍ MẬT TÌNH YÊU | 22:45 | Bạn thân | dark | Kiểu 3: Hợp nhau mà không hợp | F2F1
+b: Tao nói mày nghe bí mật này
+a: Nói đi, tao giữ kín
+b: Tao thích người có tiền
+a: Ừ tao cũng thế
+b: Hợp nhau ghê, mà tao đâu có tiền
+a: Thì tao có nói tao thích mày đâu
+== chuyenmanhinh8 | Những kiểu chuyện - công sở khó đỡ
+-- cover | Những kiểu chuyện // công sở khó đỡ
+-- chat | XIN NGHỈ PHÉP | 08:15 | Sếp | light | Kiểu 1: Nghỉ phép kiểu công sở | M1F2
+b: Sếp ơi mai em xin nghỉ một ngày ạ
+a: Có việc gì em
+b: Dạ em hơi mệt ạ
+a: Có giấy khám bệnh chưa
+b: Dạ chưa, em mệt quá chưa đi khám được
+a: Thế mai lên công ty nghỉ nhé em
+-- meme | Depressed-cat-Green-Screen-Meme-.mp4 | | 0.5 | 1.6 | 1
+-- chat | THANG MÁY HỎNG | 19:00 | Shipper | dark | Kiểu 2: Shipper lên tầng hai mươi | M2F1
+b: Anh ơi đơn em tới chưa
+a: Em đang tới ạ
+b: Anh lên tầng hai mươi giúp em nha
+a: Dạ thang máy hỏng ạ
+b: Thế anh leo bộ nha, tiện mang giúp hai ly trà sữa tầng mười chín luôn
+a: Em giao hàng chứ em đâu làm xe ôm cầu thang chị
+-- meme | Cat-with-a-drill-Green-Screen-Meme.mp4 | | 0.5 | 1.6 | 1
+-- chat | ĐƯỢC NGHỈ LÀM | 18:20 | Đồng nghiệp | light | Kiểu 3: Nghỉ đi làm, không nghỉ làm | M1M2
+b: Mai sếp cho tao nghỉ r
+a: Ngon, nghỉ nguyên ngày luôn hả
+b: Ừ, ngủ tới trưa luôn
+a: Ủa mai vẫn làm online mà
+b: Ừ thì tao nghỉ đi làm chứ đâu có nghỉ làm
+== chuyenmanhinh9 | Những kiểu khách hàng - khó tính nhất quả đất
+-- cover | Những kiểu khách hàng // khó tính nhất quả đất
+-- chat | TRÀ SỮA KHÔNG ĐÁ | 14:30 | Quán Trà Sữa | dark | Kiểu 1: Không đá nhưng phải lạnh | F2F1
+b: Shop ơi cho em ly trà sữa ko đá nha
+a: Dạ ok em
+b: Nhưng phải lạnh nha
+a: Dạ
+b: À đừng cho đường, nhưng phải ngọt á
+a: Em muốn uống trà sữa hay muốn tụi chị làm phép vậy
+-- meme | Cat-sipping-tea-green-screen.mp4 | | 0.5 | 1.6 | 1
+-- chat | ĐẶT CƠM GÀ | 11:40 | Quán Cơm | light | Kiểu 2: Yêu cầu càng lúc càng nhiều | F1M1
+b: Quán ơi cho em phần cơm gà
+a: Dạ em lấy phần nào
+b: Nhiều cơm ít gà nha, gà nhiều thịt ít xương
+a: Dạ
+b: Giá sinh viên nữa nha
+a: Hay em muốn tụi chị ăn hộ luôn ko
+-- meme | Grey-kitten-smiling-Green-Screen-Meme.mp4 | | 0.5 | 1.6 | 1
+-- chat | ĐI ĂN KIÊNG | 19:10 | Nhỏ bạn thân | dark | Kiểu 3: Ăn kiêng có bạn đồng hành | F2F1
+b: Tối đi ăn kiêng ko mày
+a: Có, đang giảm cân đây
+b: Thế ăn salad nha
+a: Ok
+b: Ủa sao gọi thêm gà rán
+a: Salad phải có bạn đồng hành chứ
+== chuyenmanhinh10 | Những kiểu người yêu - ngọt chưa được ba giây
+-- cover | Những kiểu người yêu // ngọt chưa được ba giây
+-- chat | NGƯỜI YÊU QUAN TÂM | 20:20 | Anh Yêu | light | Kiểu 1: Quan tâm nhưng không quên mình | M1F2
+b: Anh ơi nay em mệt quá
+a: Chưa ăn gì hả
+b: Chưa, gì cũng được miễn anh mua
+a: Anh đặt rồi nha
+b: Anh đặt gì thế
+a: Hai suất cơm, một cho em một cho anh, anh phải ăn mới có sức chăm em chứ
+-- meme | Cat-dancing-bailando-Meme-Green-Screen.mp4 | | 0.5 | 1.6 | 1
+-- chat | QUÀ SINH NHẬT | 10:00 | Anh Yêu | dark | Kiểu 2: Món quà bình yên | M2F1
+b: Anh ơi sinh nhật em anh tặng gì
+a: Bí mật
+b: Có đắt ko
+a: Ko, mà đẹp lắm
+b: Là gì thế
+a: Một ngày ko phải nghe em hỏi anh tặng gì
+-- meme | Kitten-floating-Green-Screen-Meme.mp4 | | 0.5 | 1.6 | 1
+-- chat | NGƯỜI HIỂU MÌNH NHẤT | 21:40 | Anh Yêu | light | Kiểu 3: Hiểu rồi nhưng không chuyển | M1F1
+b: Anh biết cái gì làm em vui nhất ko
+a: Đi du lịch hả
+b: Sai
+a: Ăn ngon?
+b: Gần đúng, là anh chuyển khoản mà ko cần em nhắc
+a: Anh hiểu rồi, anh hiểu là em cần nhắc
