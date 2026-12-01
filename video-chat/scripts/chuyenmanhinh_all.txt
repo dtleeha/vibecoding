@@ -9,12 +9,12 @@ b: Từ từ là sao má
 a: Đợi tao quen với cảm giác có tiền đã
 -- meme | Monkey-Bare-Minimum-Green-Screen-Meme-.mp4 | | 0.5 | 1.6 | 1
 -- chat | BẠN THÂN CHỤP ẢNH | 16:25 | Nhỏ bạn thân | light | Kiểu 2: Ảnh đẹp nhất là ảnh nhắm mắt | F2F1
-b: Ê chụp tao tấm ảnh đẹp đẹp nha
+b: Ê chụp tao tấm ảnh đẹp nha
 a: Ok đứng im
 b: Chụp chưa
 a: Rồi, gửi r đó
-b: Vcl sao toàn ảnh tao nhắm mắt thế
-a: Tao muốn lưu lại khoảnh khắc mày ko nhìn thấy tương lai
+b: Sao toàn ảnh tao nhắm mắt vậy
+a: Tao lưu lại lúc mày ko thấy tương lai
 -- meme | Sneaky-cat-green-screen.mp4 | | 0.5 | 1.6 | 1
 -- chat | ĐI NGANG QUA | 21:50 | Bạn cùng phòng | dark | Kiểu 3: Đi ngang qua hai tiếng | M1M2
 b: Ê hôm qua tao thấy mày ở Highlands với người yêu cũ đúng ko
@@ -109,12 +109,12 @@ b: Ơ em đặt trà sữa mà
 a: Vậy chắc chó em đặt nhầm rồi
 -- meme | Lucky-Me-Green-Screen-Meme-.mp4 | | 0.5 | 1.6 | 1
 -- chat | NHẦM SỐ TUYỂN DỤNG | 09:20 | Số lạ | light | Kiểu 2: Gọi nhầm mà trúng tuyển | M1F1
-b: Alo anh ơi bên mình có tuyển người ko ạ
-a: Có em, em ứng tuyển vị trí nào
-b: Ơ em tưởng đây là tiệm photocopy
-a: Ko sao, em biết dùng máy tính ko
+b: Alo bên mình có tuyển người ko ạ
+a: Có em, ứng tuyển vị trí nào
+b: Ơ em tưởng tiệm photocopy
+a: Em biết dùng máy tính ko
 b: Dạ biết ạ
-a: Thế thứ hai đi làm nhé, bên anh cũng chưa có máy photocopy
+a: Thứ hai đi làm nhé, bên anh chưa có máy photocopy
 -- meme | Likely-Dance-Green-Screen-Meme.mp4 | | 0.5 | 1.6 | 1
 -- chat | BÍ MẬT TÌNH YÊU | 22:45 | Bạn thân | dark | Kiểu 3: Hợp nhau mà không hợp | F2F1
 b: Tao nói mày nghe bí mật này
@@ -138,8 +138,8 @@ b: Anh ơi đơn em tới chưa
 a: Em đang tới ạ
 b: Anh lên tầng hai mươi giúp em nha
 a: Dạ thang máy hỏng ạ
-b: Thế anh leo bộ nha, tiện mang giúp hai ly trà sữa tầng mười chín luôn
-a: Em giao hàng chứ em đâu làm xe ôm cầu thang chị
+b: Anh leo bộ nha, tiện mang hai ly trà sữa tầng mười chín luôn
+a: Em giao hàng chứ đâu làm xe ôm cầu thang chị
 -- meme | Cat-with-a-drill-Green-Screen-Meme.mp4 | | 0.5 | 1.6 | 1
 -- chat | ĐƯỢC NGHỈ LÀM | 18:20 | Đồng nghiệp | light | Kiểu 3: Nghỉ đi làm, không nghỉ làm | M1M2
 b: Mai sếp cho tao nghỉ r

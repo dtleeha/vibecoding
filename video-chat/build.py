@@ -186,7 +186,7 @@ def cover_html(s):
     return open("assets/cover_tpl.html").read().replace("{PAPER}",A("paper.png")).replace("{LOGO}",A("logo_clean.png")).replace("{TITLE}",html.escape(s["hook"]).replace("//","<br>"))
 
 def main(script):
-    ids=None
+    ids=[x for x in os.environ.get('ONLY','').split(',') if x] or None
     for d_ in ("audio","out2","voice_ext"): os.makedirs(d_,exist_ok=True)
     data=load_script(script)
     global PG
