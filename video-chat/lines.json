@@ -1,757 +1,172 @@
 [
  {
-  "key": "chuyenmanhinh3_0_vo",
+  "key": "bocon_ghep_0_vo",
   "voice": "Ngọc Huyền",
-  "text": "Những kiểu bạn bè , phũ hết nấc"
+  "text": "Những kiểu nhắn tin , của bố và con"
  },
  {
-  "key": "chuyenmanhinh3_1_0",
+  "key": "bocon_ghep_1_0",
   "voice": "Phạm Tuyên",
-  "text": "Ê tao chuyển nhầm cho mày năm trăm rồi"
+  "text": "dạo này tiền tiêu hơi nhanh nhỉ con"
  },
  {
-  "key": "chuyenmanhinh3_1_1",
-  "voice": "Hải Đăng",
-  "text": "Ừ thấy rồi"
+  "key": "bocon_ghep_1_1",
+  "voice": "Ngọc Huyền",
+  "text": "dạ con mua sách học thêm ạ"
  },
  {
-  "key": "chuyenmanhinh3_1_2",
+  "key": "bocon_ghep_1_2",
   "voice": "Phạm Tuyên",
-  "text": "Chuyển lại tao nha"
+  "text": "sách gì mà ship ba lần một ngày"
  },
  {
-  "key": "chuyenmanhinh3_1_3",
-  "voice": "Hải Đăng",
-  "text": "Từ từ"
+  "key": "bocon_ghep_1_3",
+  "voice": "Ngọc Huyền",
+  "text": "sách… nhiều tập ạ"
  },
  {
-  "key": "chuyenmanhinh3_1_4",
+  "key": "bocon_ghep_1_4",
   "voice": "Phạm Tuyên",
-  "text": "Từ từ là sao má"
+  "text": "bộ đó bố cũng thích"
  },
  {
-  "key": "chuyenmanhinh3_1_5",
-  "voice": "Hải Đăng",
-  "text": "Đợi tao quen với cảm giác có tiền đã"
- },
- {
-  "key": "chuyenmanhinh3_3_0",
-  "voice": "Ngọc Huyền",
-  "text": "Ê chụp tao tấm ảnh đẹp nha"
- },
- {
-  "key": "chuyenmanhinh3_3_1",
-  "voice": "Trúc Ly",
-  "text": "Ok đứng im"
- },
- {
-  "key": "chuyenmanhinh3_3_2",
-  "voice": "Ngọc Huyền",
-  "text": "Chụp chưa"
- },
- {
-  "key": "chuyenmanhinh3_3_3",
-  "voice": "Trúc Ly",
-  "text": "Rồi, gửi rồi đó"
- },
- {
-  "key": "chuyenmanhinh3_3_4",
-  "voice": "Ngọc Huyền",
-  "text": "Sao toàn ảnh tao nhắm mắt vậy"
- },
- {
-  "key": "chuyenmanhinh3_3_5",
-  "voice": "Trúc Ly",
-  "text": "Tao lưu lại lúc mày không thấy tương lai"
- },
- {
-  "key": "chuyenmanhinh3_5_0",
-  "voice": "Hải Đăng",
-  "text": "Ê hôm qua tao thấy mày ở Hai lân với người yêu cũ đúng không"
- },
- {
-  "key": "chuyenmanhinh3_5_1",
+  "key": "bocon_ghep_1_5",
   "voice": "Phạm Tuyên",
-  "text": "Đâu ra"
+  "text": "mai mua giúp bố ly size L, ít đá"
  },
  {
-  "key": "chuyenmanhinh3_5_2",
+  "key": "bocon_ghep_3_0",
   "voice": "Hải Đăng",
-  "text": "Tao thấy tận mắt luôn"
+  "text": "tối nay mấy giờ con về"
  },
  {
-  "key": "chuyenmanhinh3_5_3",
+  "key": "bocon_ghep_3_1",
+  "voice": "Trúc Ly",
+  "text": "con về muộn xíu, khoảng mười một giờ ạ"
+ },
+ {
+  "key": "bocon_ghep_3_2",
+  "voice": "Hải Đăng",
+  "text": "nhà mình khóa cổng mười giờ"
+ },
+ {
+  "key": "bocon_ghep_3_3",
+  "voice": "Trúc Ly",
+  "text": "vậy bố để chìa dưới chậu cây nha"
+ },
+ {
+  "key": "bocon_ghep_3_4",
+  "voice": "Hải Đăng",
+  "text": "ừ, bố để rồi"
+ },
+ {
+  "key": "bocon_ghep_3_5",
+  "voice": "Trúc Ly",
+  "text": "bố thương con quá"
+ },
+ {
+  "key": "bocon_ghep_3_6",
+  "voice": "Hải Đăng",
+  "text": "chậu cây đó bố bán rồi"
+ },
+ {
+  "key": "bocon_ghep_5_0",
   "voice": "Phạm Tuyên",
-  "text": "Tao đi ngang qua thôi"
+  "text": "con ơi điện thoại bố báo đầy bộ nhớ"
  },
  {
-  "key": "chuyenmanhinh3_5_4",
-  "voice": "Hải Đăng",
-  "text": "Đi ngang qua mà ngồi hai tiếng á"
+  "key": "bocon_ghep_5_1",
+  "voice": "Trúc Ly",
+  "text": "bố xóa bớt ảnh đi ạ"
  },
  {
-  "key": "chuyenmanhinh3_5_5",
+  "key": "bocon_ghep_5_2",
   "voice": "Phạm Tuyên",
-  "text": "Tại nó gọi thêm bánh"
+  "text": "bố xóa ba trăm tấm rồi mà vẫn đầy"
  },
  {
-  "key": "chuyenmanhinh4_0_vo",
-  "voice": "Ngọc Huyền",
-  "text": "Những kiểu người yêu , khó chiều hết sức"
+  "key": "bocon_ghep_5_3",
+  "voice": "Trúc Ly",
+  "text": "bố chụp gì nhiều vậy"
  },
  {
-  "key": "chuyenmanhinh4_1_0",
-  "voice": "Ngọc Huyền",
-  "text": "Anh ơiii"
- },
- {
-  "key": "chuyenmanhinh4_1_1",
+  "key": "bocon_ghep_5_4",
   "voice": "Phạm Tuyên",
-  "text": "Anh đây"
+  "text": "chụp cái cây bố định tặng mẹ"
  },
  {
-  "key": "chuyenmanhinh4_1_2",
-  "voice": "Ngọc Huyền",
-  "text": "Nay anh trả lời nhanh thế"
+  "key": "bocon_ghep_5_5",
+  "voice": "Trúc Ly",
+  "text": "cây gì vậy bố"
  },
  {
-  "key": "chuyenmanhinh4_1_3",
+  "key": "bocon_ghep_5_6",
   "voice": "Phạm Tuyên",
-  "text": "Tại nhớ em"
+  "text": "hoa chưa nở, bố chụp mỗi ngày để canh"
  },
  {
-  "key": "chuyenmanhinh4_1_4",
+  "key": "bocon_ghep_7_0",
+  "voice": "Hải Đăng",
+  "text": "tối nay con đi đâu đó"
+ },
+ {
+  "key": "bocon_ghep_7_1",
   "voice": "Ngọc Huyền",
-  "text": "Hôm qua em nhắn sao không trả lời"
+  "text": "con đi ăn với bạn ạ"
  },
  {
-  "key": "chuyenmanhinh4_1_5",
+  "key": "bocon_ghep_7_2",
+  "voice": "Hải Đăng",
+  "text": "bạn tên gì"
+ },
+ {
+  "key": "bocon_ghep_7_3",
+  "voice": "Ngọc Huyền",
+  "text": "bạn Minh ạ"
+ },
+ {
+  "key": "bocon_ghep_7_4",
+  "voice": "Hải Đăng",
+  "text": "Minh bạn hay Minh người yêu"
+ },
+ {
+  "key": "bocon_ghep_7_5",
+  "voice": "Ngọc Huyền",
+  "text": "dạ… bạn"
+ },
+ {
+  "key": "bocon_ghep_7_6",
+  "voice": "Hải Đăng",
+  "text": "ừ, bố đặt bàn rồi, bàn bên cạnh"
+ },
+ {
+  "key": "bocon_ghep_9_0",
   "voice": "Phạm Tuyên",
-  "text": "Hôm qua anh bận nhớ người khác"
+  "text": "con ơi ét ô ét là gì"
  },
  {
-  "key": "chuyenmanhinh4_3_0",
-  "voice": "Hải Đăng",
-  "text": "Tối nay ăn gì em"
- },
- {
-  "key": "chuyenmanhinh4_3_1",
+  "key": "bocon_ghep_9_1",
   "voice": "Ngọc Huyền",
-  "text": "Gì cũng được"
+  "text": "ét ô ét là kêu cứu đó bố"
  },
  {
-  "key": "chuyenmanhinh4_3_2",
-  "voice": "Hải Đăng",
-  "text": "Bún bò nha"
- },
- {
-  "key": "chuyenmanhinh4_3_3",
-  "voice": "Ngọc Huyền",
-  "text": "Không thích"
- },
- {
-  "key": "chuyenmanhinh4_3_4",
-  "voice": "Hải Đăng",
-  "text": "Vậy rốt cuộc em muốn ăn gì"
- },
- {
-  "key": "chuyenmanhinh4_3_5",
-  "voice": "Ngọc Huyền",
-  "text": "Tự hiểu đi"
- },
- {
-  "key": "chuyenmanhinh4_5_0",
+  "key": "bocon_ghep_9_2",
   "voice": "Phạm Tuyên",
-  "text": "Anh đang làm gì đấy"
+  "text": "ừ, vậy bố đang ét ô ét"
  },
  {
-  "key": "chuyenmanhinh4_5_1",
-  "voice": "Trúc Ly",
-  "text": "Nằm ôm điện thoại"
+  "key": "bocon_ghep_9_3",
+  "voice": "Ngọc Huyền",
+  "text": "bố ở đâu, có sao không ạ"
  },
  {
-  "key": "chuyenmanhinh4_5_2",
+  "key": "bocon_ghep_9_4",
   "voice": "Phạm Tuyên",
-  "text": "Anh yêu điện thoại hơn em à"
+  "text": "bố đứng trước cổng trường"
  },
  {
-  "key": "chuyenmanhinh4_5_3",
-  "voice": "Trúc Ly",
-  "text": "Đâu có"
- },
- {
-  "key": "chuyenmanhinh4_5_4",
+  "key": "bocon_ghep_9_5",
   "voice": "Phạm Tuyên",
-  "text": "Thế chọn em hay điện thoại"
- },
- {
-  "key": "chuyenmanhinh4_5_5",
-  "voice": "Trúc Ly",
-  "text": "Em, nhưng em đâu có sạc được cho anh"
- },
- {
-  "key": "chuyenmanhinh5_0_vo",
-  "voice": "Ngọc Huyền",
-  "text": "Những kiểu người yêu , làm mình đứng hình"
- },
- {
-  "key": "chuyenmanhinh5_1_0",
-  "voice": "Trúc Ly",
-  "text": "Anh cho em mật khẩu điện thoại đi"
- },
- {
-  "key": "chuyenmanhinh5_1_1",
-  "voice": "Hải Đăng",
-  "text": "Ngày sinh em đó"
- },
- {
-  "key": "chuyenmanhinh5_1_2",
-  "voice": "Trúc Ly",
-  "text": "Trời ơi yêu thế"
- },
- {
-  "key": "chuyenmanhinh5_1_3",
-  "voice": "Hải Đăng",
-  "text": "Ừ tại anh quên mật khẩu cũ rồi"
- },
- {
-  "key": "chuyenmanhinh5_1_4",
-  "voice": "Trúc Ly",
-  "text": "Pass cũ là gì"
- },
- {
-  "key": "chuyenmanhinh5_1_5",
-  "voice": "Hải Đăng",
-  "text": "Ngày sinh người yêu cũ"
- },
- {
-  "key": "chuyenmanhinh5_3_0",
-  "voice": "Ngọc Huyền",
-  "text": "Em nghĩ mình chia tay đi"
- },
- {
-  "key": "chuyenmanhinh5_3_1",
-  "voice": "Phạm Tuyên",
-  "text": "Sao thế em"
- },
- {
-  "key": "chuyenmanhinh5_3_2",
-  "voice": "Ngọc Huyền",
-  "text": "Anh hết quan tâm em rồi"
- },
- {
-  "key": "chuyenmanhinh5_3_3",
-  "voice": "Phạm Tuyên",
-  "text": "Anh vẫn quan tâm mà"
- },
- {
-  "key": "chuyenmanhinh5_3_4",
-  "voice": "Ngọc Huyền",
-  "text": "Thế anh nhớ hôm nay ngày gì không"
- },
- {
-  "key": "chuyenmanhinh5_3_5",
-  "voice": "Phạm Tuyên",
-  "text": "Nhớ, ngày em đòi chia tay, tháng nào em chả đòi một lần"
- },
- {
-  "key": "chuyenmanhinh5_5_0",
-  "voice": "Ngọc Huyền",
-  "text": "Anh ngủ chưa"
- },
- {
-  "key": "chuyenmanhinh5_5_1",
-  "voice": "Hải Đăng",
-  "text": "Chưa, sao em"
- },
- {
-  "key": "chuyenmanhinh5_5_2",
-  "voice": "Ngọc Huyền",
-  "text": "Nhớ anh quá, ước gì giờ anh ở đây"
- },
- {
-  "key": "chuyenmanhinh5_5_3",
-  "voice": "Hải Đăng",
-  "text": "Anh dưới nhà em nè"
- },
- {
-  "key": "chuyenmanhinh5_5_4",
-  "voice": "Ngọc Huyền",
-  "text": "Hả thật á"
- },
- {
-  "key": "chuyenmanhinh5_5_5",
-  "voice": "Hải Đăng",
-  "text": "Ừ, xuống mở cửa đi, muỗi cắn anh sưng hết rồi"
- },
- {
-  "key": "chuyenmanhinh6_0_vo",
-  "voice": "Ngọc Huyền",
-  "text": "Những kiểu bố mẹ , biết hết mọi chuyện"
- },
- {
-  "key": "chuyenmanhinh6_1_0",
-  "voice": "Hải Đăng",
-  "text": "Mẹ ơi con kể mẹ đừng nói ai nha"
- },
- {
-  "key": "chuyenmanhinh6_1_1",
-  "voice": "Ngọc Huyền",
-  "text": "Ừ mẹ hứa"
- },
- {
-  "key": "chuyenmanhinh6_1_2",
-  "voice": "Hải Đăng",
-  "text": "Con bị điểm kém Toán"
- },
- {
-  "key": "chuyenmanhinh6_1_3",
-  "voice": "Ngọc Huyền",
-  "text": "Mẹ biết rồi"
- },
- {
-  "key": "chuyenmanhinh6_1_4",
-  "voice": "Hải Đăng",
-  "text": "Ủa sao mẹ biết"
- },
- {
-  "key": "chuyenmanhinh6_1_5",
-  "voice": "Ngọc Huyền",
-  "text": "Mẹ vừa gọi cô giáo hỏi, mẹ có nói ai đâu"
- },
- {
-  "key": "chuyenmanhinh6_3_0",
-  "voice": "Trúc Ly",
-  "text": "Bố ơi chiều bố đón con được không"
- },
- {
-  "key": "chuyenmanhinh6_3_1",
-  "voice": "Hải Đăng",
-  "text": "Được, mấy giờ con"
- },
- {
-  "key": "chuyenmanhinh6_3_2",
-  "voice": "Trúc Ly",
-  "text": "Năm giờ nha bố"
- },
- {
-  "key": "chuyenmanhinh6_3_3",
-  "voice": "Hải Đăng",
-  "text": "Bố đang đi rồi"
- },
- {
-  "key": "chuyenmanhinh6_3_4",
-  "voice": "Trúc Ly",
-  "text": "Ơ mới ba giờ mà bố"
- },
- {
-  "key": "chuyenmanhinh6_3_5",
-  "voice": "Hải Đăng",
-  "text": "Bố đang xin phép mẹ con, hai tiếng nữa mới được đi"
- },
- {
-  "key": "chuyenmanhinh6_5_0",
-  "voice": "Trúc Ly",
-  "text": "Em nhớ anh quá, tối nay anh qua em nha"
- },
- {
-  "key": "chuyenmanhinh6_5_1",
-  "voice": "Ngọc Huyền",
-  "text": "Con ơi, đây là nhóm gia đình"
- },
- {
-  "key": "chuyenmanhinh6_5_2",
-  "voice": "Trúc Ly",
-  "text": "hả"
- },
- {
-  "key": "chuyenmanhinh6_5_3",
-  "voice": "Ngọc Huyền",
-  "text": "Cả nhà đọc hết rồi"
- },
- {
-  "key": "chuyenmanhinh6_5_4",
-  "voice": "Trúc Ly",
-  "text": "Cho con xin mất tích"
- },
- {
-  "key": "chuyenmanhinh6_5_5",
-  "voice": "Ngọc Huyền",
-  "text": "Bố con đang đặt vé đón con về đó"
- },
- {
-  "key": "chuyenmanhinh7_0_vo",
-  "voice": "Ngọc Huyền",
-  "text": "Những kiểu nhắn nhầm , cười muốn xỉu"
- },
- {
-  "key": "chuyenmanhinh7_1_0",
-  "voice": "Trúc Ly",
-  "text": "Anh ơi đơn em tới đâu rồi"
- },
- {
-  "key": "chuyenmanhinh7_1_1",
-  "voice": "Hải Đăng",
-  "text": "Nhà em có nuôi chó không"
- },
- {
-  "key": "chuyenmanhinh7_1_2",
-  "voice": "Trúc Ly",
-  "text": "Có, sao anh biết"
- },
- {
-  "key": "chuyenmanhinh7_1_3",
-  "voice": "Hải Đăng",
-  "text": "Vì em đặt đồ ăn cho chó mà"
- },
- {
-  "key": "chuyenmanhinh7_1_4",
-  "voice": "Trúc Ly",
-  "text": "Ơ em đặt trà sữa mà"
- },
- {
-  "key": "chuyenmanhinh7_1_5",
-  "voice": "Hải Đăng",
-  "text": "Vậy chắc chó em đặt nhầm rồi"
- },
- {
-  "key": "chuyenmanhinh7_3_0",
-  "voice": "Ngọc Huyền",
-  "text": "Alo bên mình có tuyển người không ạ"
- },
- {
-  "key": "chuyenmanhinh7_3_1",
-  "voice": "Phạm Tuyên",
-  "text": "Có em, ứng tuyển vị trí nào"
- },
- {
-  "key": "chuyenmanhinh7_3_2",
-  "voice": "Ngọc Huyền",
-  "text": "Ơ em tưởng tiệm photocopy"
- },
- {
-  "key": "chuyenmanhinh7_3_3",
-  "voice": "Phạm Tuyên",
-  "text": "Em biết dùng máy tính không"
- },
- {
-  "key": "chuyenmanhinh7_3_4",
-  "voice": "Ngọc Huyền",
-  "text": "Dạ biết ạ"
- },
- {
-  "key": "chuyenmanhinh7_3_5",
-  "voice": "Phạm Tuyên",
-  "text": "Thứ hai đi làm nhé, bên anh chưa có máy photocopy"
- },
- {
-  "key": "chuyenmanhinh7_5_0",
-  "voice": "Ngọc Huyền",
-  "text": "Tao nói mày nghe bí mật này"
- },
- {
-  "key": "chuyenmanhinh7_5_1",
-  "voice": "Trúc Ly",
-  "text": "Nói đi, tao giữ kín"
- },
- {
-  "key": "chuyenmanhinh7_5_2",
-  "voice": "Ngọc Huyền",
-  "text": "Tao thích người có tiền"
- },
- {
-  "key": "chuyenmanhinh7_5_3",
-  "voice": "Trúc Ly",
-  "text": "Ừ tao cũng thế"
- },
- {
-  "key": "chuyenmanhinh7_5_4",
-  "voice": "Ngọc Huyền",
-  "text": "Hợp nhau ghê, mà tao đâu có tiền"
- },
- {
-  "key": "chuyenmanhinh7_5_5",
-  "voice": "Trúc Ly",
-  "text": "Thì tao có nói tao thích mày đâu"
- },
- {
-  "key": "chuyenmanhinh8_0_vo",
-  "voice": "Ngọc Huyền",
-  "text": "Những kiểu chuyện , công sở khó đỡ"
- },
- {
-  "key": "chuyenmanhinh8_1_0",
-  "voice": "Trúc Ly",
-  "text": "Sếp ơi mai em xin nghỉ một ngày ạ"
- },
- {
-  "key": "chuyenmanhinh8_1_1",
-  "voice": "Phạm Tuyên",
-  "text": "Có việc gì em"
- },
- {
-  "key": "chuyenmanhinh8_1_2",
-  "voice": "Trúc Ly",
-  "text": "Dạ em hơi mệt ạ"
- },
- {
-  "key": "chuyenmanhinh8_1_3",
-  "voice": "Phạm Tuyên",
-  "text": "Có giấy khám bệnh chưa"
- },
- {
-  "key": "chuyenmanhinh8_1_4",
-  "voice": "Trúc Ly",
-  "text": "Dạ chưa, em mệt quá chưa đi khám được"
- },
- {
-  "key": "chuyenmanhinh8_1_5",
-  "voice": "Phạm Tuyên",
-  "text": "Thế mai lên công ty nghỉ nhé em"
- },
- {
-  "key": "chuyenmanhinh8_3_0",
-  "voice": "Ngọc Huyền",
-  "text": "Anh ơi đơn em tới chưa"
- },
- {
-  "key": "chuyenmanhinh8_3_1",
-  "voice": "Hải Đăng",
-  "text": "Em đang tới ạ"
- },
- {
-  "key": "chuyenmanhinh8_3_2",
-  "voice": "Ngọc Huyền",
-  "text": "Anh lên tầng hai mươi nha"
- },
- {
-  "key": "chuyenmanhinh8_3_3",
-  "voice": "Hải Đăng",
-  "text": "Dạ thang máy hỏng ạ"
- },
- {
-  "key": "chuyenmanhinh8_3_4",
-  "voice": "Ngọc Huyền",
-  "text": "Anh leo bộ nha, tiện mang hai ly trà sữa tầng mười chín"
- },
- {
-  "key": "chuyenmanhinh8_3_5",
-  "voice": "Hải Đăng",
-  "text": "Em giao hàng chứ đâu làm xe ôm cầu thang chị"
- },
- {
-  "key": "chuyenmanhinh8_5_0",
-  "voice": "Hải Đăng",
-  "text": "Mai sếp cho tao nghỉ rồi"
- },
- {
-  "key": "chuyenmanhinh8_5_1",
-  "voice": "Phạm Tuyên",
-  "text": "Ngon, nghỉ nguyên ngày luôn hả"
- },
- {
-  "key": "chuyenmanhinh8_5_2",
-  "voice": "Hải Đăng",
-  "text": "Ừ, ngủ tới trưa luôn"
- },
- {
-  "key": "chuyenmanhinh8_5_3",
-  "voice": "Phạm Tuyên",
-  "text": "Ủa mai vẫn làm online mà"
- },
- {
-  "key": "chuyenmanhinh8_5_4",
-  "voice": "Hải Đăng",
-  "text": "Ừ thì tao nghỉ đi làm chứ đâu có nghỉ làm"
- },
- {
-  "key": "chuyenmanhinh9_0_vo",
-  "voice": "Ngọc Huyền",
-  "text": "Những kiểu khách hàng , khó tính nhất quả đất"
- },
- {
-  "key": "chuyenmanhinh9_1_0",
-  "voice": "Ngọc Huyền",
-  "text": "Shop ơi cho em ly trà sữa không đá nha"
- },
- {
-  "key": "chuyenmanhinh9_1_1",
-  "voice": "Trúc Ly",
-  "text": "Dạ ok em"
- },
- {
-  "key": "chuyenmanhinh9_1_2",
-  "voice": "Ngọc Huyền",
-  "text": "Nhưng phải lạnh nha"
- },
- {
-  "key": "chuyenmanhinh9_1_3",
-  "voice": "Trúc Ly",
-  "text": "Dạ"
- },
- {
-  "key": "chuyenmanhinh9_1_4",
-  "voice": "Ngọc Huyền",
-  "text": "À đừng cho đường, nhưng phải ngọt á"
- },
- {
-  "key": "chuyenmanhinh9_1_5",
-  "voice": "Trúc Ly",
-  "text": "Em muốn uống trà sữa hay muốn tụi chị làm phép vậy"
- },
- {
-  "key": "chuyenmanhinh9_3_0",
-  "voice": "Phạm Tuyên",
-  "text": "Quán ơi cho em phần cơm gà"
- },
- {
-  "key": "chuyenmanhinh9_3_1",
-  "voice": "Ngọc Huyền",
-  "text": "Dạ em lấy phần nào"
- },
- {
-  "key": "chuyenmanhinh9_3_2",
-  "voice": "Phạm Tuyên",
-  "text": "Nhiều cơm ít gà nha, gà nhiều thịt ít xương"
- },
- {
-  "key": "chuyenmanhinh9_3_3",
-  "voice": "Ngọc Huyền",
-  "text": "Dạ"
- },
- {
-  "key": "chuyenmanhinh9_3_4",
-  "voice": "Phạm Tuyên",
-  "text": "Giá sinh viên nữa nha"
- },
- {
-  "key": "chuyenmanhinh9_3_5",
-  "voice": "Ngọc Huyền",
-  "text": "Hay em muốn tụi chị ăn hộ luôn không"
- },
- {
-  "key": "chuyenmanhinh9_5_0",
-  "voice": "Ngọc Huyền",
-  "text": "Tối đi ăn kiêng không mày"
- },
- {
-  "key": "chuyenmanhinh9_5_1",
-  "voice": "Trúc Ly",
-  "text": "Có, đang giảm cân đây"
- },
- {
-  "key": "chuyenmanhinh9_5_2",
-  "voice": "Ngọc Huyền",
-  "text": "Thế ăn salad nha"
- },
- {
-  "key": "chuyenmanhinh9_5_3",
-  "voice": "Trúc Ly",
-  "text": "Ok"
- },
- {
-  "key": "chuyenmanhinh9_5_4",
-  "voice": "Ngọc Huyền",
-  "text": "Ủa sao gọi thêm gà rán"
- },
- {
-  "key": "chuyenmanhinh9_5_5",
-  "voice": "Trúc Ly",
-  "text": "Salad phải có bạn đồng hành chứ"
- },
- {
-  "key": "chuyenmanhinh10_0_vo",
-  "voice": "Ngọc Huyền",
-  "text": "Những kiểu người yêu , ngọt chưa được ba giây"
- },
- {
-  "key": "chuyenmanhinh10_1_0",
-  "voice": "Trúc Ly",
-  "text": "Anh ơi nay em mệt quá"
- },
- {
-  "key": "chuyenmanhinh10_1_1",
-  "voice": "Phạm Tuyên",
-  "text": "Chưa ăn gì hả"
- },
- {
-  "key": "chuyenmanhinh10_1_2",
-  "voice": "Trúc Ly",
-  "text": "Chưa, gì cũng được miễn anh mua"
- },
- {
-  "key": "chuyenmanhinh10_1_3",
-  "voice": "Phạm Tuyên",
-  "text": "Anh đặt rồi nha"
- },
- {
-  "key": "chuyenmanhinh10_1_4",
-  "voice": "Trúc Ly",
-  "text": "Anh đặt gì thế"
- },
- {
-  "key": "chuyenmanhinh10_1_5",
-  "voice": "Phạm Tuyên",
-  "text": "Hai suất cơm, một cho em một cho anh, anh phải ăn mới có sức chăm em chứ"
- },
- {
-  "key": "chuyenmanhinh10_3_0",
-  "voice": "Ngọc Huyền",
-  "text": "Anh ơi sinh nhật em anh tặng gì"
- },
- {
-  "key": "chuyenmanhinh10_3_1",
-  "voice": "Hải Đăng",
-  "text": "Bí mật"
- },
- {
-  "key": "chuyenmanhinh10_3_2",
-  "voice": "Ngọc Huyền",
-  "text": "Có đắt không"
- },
- {
-  "key": "chuyenmanhinh10_3_3",
-  "voice": "Hải Đăng",
-  "text": "Ko, mà đẹp lắm"
- },
- {
-  "key": "chuyenmanhinh10_3_4",
-  "voice": "Ngọc Huyền",
-  "text": "Là gì thế"
- },
- {
-  "key": "chuyenmanhinh10_3_5",
-  "voice": "Hải Đăng",
-  "text": "Một ngày không phải nghe em hỏi anh tặng gì"
- },
- {
-  "key": "chuyenmanhinh10_5_0",
-  "voice": "Ngọc Huyền",
-  "text": "Anh biết cái gì làm em vui nhất không"
- },
- {
-  "key": "chuyenmanhinh10_5_1",
-  "voice": "Phạm Tuyên",
-  "text": "Đi du lịch hả"
- },
- {
-  "key": "chuyenmanhinh10_5_2",
-  "voice": "Ngọc Huyền",
-  "text": "Sai"
- },
- {
-  "key": "chuyenmanhinh10_5_3",
-  "voice": "Phạm Tuyên",
-  "text": "Ăn ngon?"
- },
- {
-  "key": "chuyenmanhinh10_5_4",
-  "voice": "Ngọc Huyền",
-  "text": "Gần đúng, là anh chuyển khoản mà không cần em nhắc"
- },
- {
-  "key": "chuyenmanhinh10_5_5",
-  "voice": "Phạm Tuyên",
-  "text": "Anh hiểu rồi, anh hiểu là em cần nhắc"
+  "text": "con ra đưa áo mưa cho bố đi"
  }
 ]
