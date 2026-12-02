@@ -1,0 +1,44 @@
+== bocon_ghep | Những kiểu nhắn tin của bố và con
+-- cover | Những kiểu nhắn tin // của bố và con
+-- chat | HẾT TIỀN VÌ SÁCH | 21:10 | Bố | light | Kiểu 1: Bố hỏi chuyện tiền | M1F1
+a: dạo này tiền tiêu hơi nhanh nhỉ con
+b: dạ con mua sách học thêm ạ
+a: sách gì mà ship ba lần một ngày
+b: {wow} sách… nhiều tập ạ
+a: bộ đó bố cũng thích
+a: {cuoi} mai mua giúp bố ly size L, ít đá
+-- meme | Cat-laughing-Green-Screen-Meme.mp4 | | 0.5 | 1.6 | 1
+-- chat | VỀ MUỘN | 22:30 | Bố | dark | Kiểu 2: Con xin về muộn | M2F2
+a: tối nay mấy giờ con về
+b: con về muộn xíu, khoảng mười một giờ ạ
+a: nhà mình khóa cổng mười giờ
+b: vậy bố để chìa dưới chậu cây nha
+a: ừ, bố để rồi
+b: bố thương con quá
+a: {cuoi} chậu cây đó bố bán rồi
+-- meme | Shocked-cat-looking-at-phone-Green-Screen.mp4 | | 0.5 | 1.6 | 1
+-- chat | HẾT DUNG LƯỢNG | 20:05 | Bố | light | Kiểu 3: Bố hết dung lượng điện thoại | M1F2
+a: con ơi điện thoại bố báo đầy bộ nhớ
+b: bố xóa bớt ảnh đi ạ
+a: bố xóa ba trăm tấm rồi mà vẫn đầy
+b: bố chụp gì nhiều vậy
+a: chụp cái cây bố định tặng mẹ
+b: {wow} cây gì vậy bố
+a: {khoc} hoa chưa nở, bố chụp mỗi ngày để canh
+-- meme | Grey-kitten-smiling-Green-Screen-Meme.mp4 | | 0.5 | 1.6 | 1
+-- chat | ĐI ĂN VỚI BẠN | 18:40 | Bố | dark | Kiểu 4: Con đi ăn với bạn | M2F1
+a: tối nay con đi đâu đó
+b: con đi ăn với bạn ạ
+a: bạn tên gì
+b: bạn Minh ạ
+a: Minh bạn hay Minh người yêu
+b: {wow} dạ… bạn
+a: {cuoi} ừ, bố đặt bàn rồi, bàn bên cạnh
+-- meme | Sneaky-cat-green-screen.mp4 | | 0.5 | 1.6 | 1
+-- chat | BỐ HỌC NHẮN TIN | 17:15 | Bố | light | Kiểu 5: Bố học tiếng mạng | M1F1
+a: con ơi ét ô ét là gì
+b: ét ô ét là kêu cứu đó bố
+a: ừ, vậy bố đang ét ô ét
+b: {wow} bố ở đâu, có sao không ạ
+a: bố đứng trước cổng trường
+a: {meu} con ra đưa áo mưa cho bố đi
