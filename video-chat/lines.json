@@ -7,7 +7,7 @@
  {
   "key": "bocon_ghep_1_0",
   "voice": "Phạm Tuyên",
-  "text": "dạo này tiền tiêu hơi nhanh nhỉ con"
+  "text": "dạo này con tiêu tiền nhanh nhỉ"
  },
  {
   "key": "bocon_ghep_1_1",
@@ -17,7 +17,7 @@
  {
   "key": "bocon_ghep_1_2",
   "voice": "Phạm Tuyên",
-  "text": "sách gì mà ship ba lần một ngày"
+  "text": "sách gì ship ba lần một ngày"
  },
  {
   "key": "bocon_ghep_1_3",
@@ -32,7 +32,7 @@
  {
   "key": "bocon_ghep_1_5",
   "voice": "Phạm Tuyên",
-  "text": "mai mua giúp bố ly size L, ít đá"
+  "text": "mai mua giúp bố ly size L"
  },
  {
   "key": "bocon_ghep_3_0",
@@ -42,7 +42,7 @@
  {
   "key": "bocon_ghep_3_1",
   "voice": "Trúc Ly",
-  "text": "con về muộn xíu, khoảng mười một giờ ạ"
+  "text": "khoảng mười một giờ ạ"
  },
  {
   "key": "bocon_ghep_3_2",
@@ -56,23 +56,18 @@
  },
  {
   "key": "bocon_ghep_3_4",
-  "voice": "Hải Đăng",
-  "text": "ừ, bố để rồi"
- },
- {
-  "key": "bocon_ghep_3_5",
   "voice": "Trúc Ly",
   "text": "bố thương con quá"
  },
  {
-  "key": "bocon_ghep_3_6",
+  "key": "bocon_ghep_3_5",
   "voice": "Hải Đăng",
   "text": "chậu cây đó bố bán rồi"
  },
  {
   "key": "bocon_ghep_5_0",
   "voice": "Phạm Tuyên",
-  "text": "con ơi điện thoại bố báo đầy bộ nhớ"
+  "text": "điện thoại bố báo đầy bộ nhớ"
  },
  {
   "key": "bocon_ghep_5_1",
@@ -82,7 +77,7 @@
  {
   "key": "bocon_ghep_5_2",
   "voice": "Phạm Tuyên",
-  "text": "bố xóa ba trăm tấm rồi mà vẫn đầy"
+  "text": "bố xóa ba trăm tấm rồi"
  },
  {
   "key": "bocon_ghep_5_3",
@@ -92,17 +87,12 @@
  {
   "key": "bocon_ghep_5_4",
   "voice": "Phạm Tuyên",
-  "text": "chụp cái cây bố định tặng mẹ"
+  "text": "chụp cái cây định tặng mẹ"
  },
  {
   "key": "bocon_ghep_5_5",
-  "voice": "Trúc Ly",
-  "text": "cây gì vậy bố"
- },
- {
-  "key": "bocon_ghep_5_6",
   "voice": "Phạm Tuyên",
-  "text": "hoa chưa nở, bố chụp mỗi ngày để canh"
+  "text": "hoa chưa nở, chụp mỗi ngày canh"
  },
  {
   "key": "bocon_ghep_7_0",
@@ -112,32 +102,27 @@
  {
   "key": "bocon_ghep_7_1",
   "voice": "Ngọc Huyền",
-  "text": "con đi ăn với bạn ạ"
+  "text": "con đi ăn với bạn Minh ạ"
  },
  {
   "key": "bocon_ghep_7_2",
   "voice": "Hải Đăng",
-  "text": "bạn tên gì"
+  "text": "Minh bạn hay Minh người yêu"
  },
  {
   "key": "bocon_ghep_7_3",
   "voice": "Ngọc Huyền",
-  "text": "bạn Minh ạ"
+  "text": "dạ… bạn"
  },
  {
   "key": "bocon_ghep_7_4",
   "voice": "Hải Đăng",
-  "text": "Minh bạn hay Minh người yêu"
+  "text": "ừ"
  },
  {
   "key": "bocon_ghep_7_5",
-  "voice": "Ngọc Huyền",
-  "text": "dạ… bạn"
- },
- {
-  "key": "bocon_ghep_7_6",
   "voice": "Hải Đăng",
-  "text": "ừ, bố đặt bàn rồi, bàn bên cạnh"
+  "text": "bố đặt bàn rồi, bàn bên cạnh"
  },
  {
   "key": "bocon_ghep_9_0",
