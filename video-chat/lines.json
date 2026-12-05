@@ -1,157 +1,52 @@
 [
  {
-  "key": "bocon_ghep_0_vo",
-  "voice": "Ngọc Huyền",
-  "text": "Những kiểu nhắn tin , của bố và con"
- },
- {
-  "key": "bocon_ghep_1_0",
-  "voice": "Phạm Tuyên",
-  "text": "dạo này con tiêu tiền nhanh nhỉ"
- },
- {
-  "key": "bocon_ghep_1_1",
-  "voice": "Ngọc Huyền",
-  "text": "dạ con mua sách học thêm ạ"
- },
- {
-  "key": "bocon_ghep_1_2",
-  "voice": "Phạm Tuyên",
-  "text": "sách gì ship ba lần một ngày"
- },
- {
-  "key": "bocon_ghep_1_3",
-  "voice": "Ngọc Huyền",
-  "text": "sách… nhiều tập ạ"
- },
- {
-  "key": "bocon_ghep_1_4",
-  "voice": "Phạm Tuyên",
-  "text": "bộ đó bố cũng thích"
- },
- {
-  "key": "bocon_ghep_1_5",
-  "voice": "Phạm Tuyên",
-  "text": "mai mua giúp bố ly size L"
- },
- {
-  "key": "bocon_ghep_3_0",
-  "voice": "Hải Đăng",
-  "text": "tối nay mấy giờ con về"
- },
- {
-  "key": "bocon_ghep_3_1",
+  "key": "thu1_muontien_0_0",
   "voice": "Trúc Ly",
-  "text": "khoảng mười một giờ ạ"
+  "text": "mày ơi cho tao mượn lại 500 nghìn"
  },
  {
-  "key": "bocon_ghep_3_2",
-  "voice": "Hải Đăng",
-  "text": "nhà mình khóa cổng mười giờ"
- },
- {
-  "key": "bocon_ghep_3_3",
-  "voice": "Trúc Ly",
-  "text": "vậy bố để chìa dưới chậu cây nha"
- },
- {
-  "key": "bocon_ghep_3_4",
-  "voice": "Trúc Ly",
-  "text": "bố thương con quá"
- },
- {
-  "key": "bocon_ghep_3_5",
-  "voice": "Hải Đăng",
-  "text": "chậu cây đó bố bán rồi"
- },
- {
-  "key": "bocon_ghep_5_0",
-  "voice": "Phạm Tuyên",
-  "text": "điện thoại bố báo đầy bộ nhớ"
- },
- {
-  "key": "bocon_ghep_5_1",
-  "voice": "Trúc Ly",
-  "text": "bố xóa bớt ảnh đi ạ"
- },
- {
-  "key": "bocon_ghep_5_2",
-  "voice": "Phạm Tuyên",
-  "text": "bố xóa ba trăm tấm rồi"
- },
- {
-  "key": "bocon_ghep_5_3",
-  "voice": "Trúc Ly",
-  "text": "bố chụp gì nhiều vậy"
- },
- {
-  "key": "bocon_ghep_5_4",
-  "voice": "Phạm Tuyên",
-  "text": "chụp cái cây định tặng mẹ"
- },
- {
-  "key": "bocon_ghep_5_5",
-  "voice": "Phạm Tuyên",
-  "text": "hoa chưa nở, chụp mỗi ngày canh"
- },
- {
-  "key": "bocon_ghep_7_0",
-  "voice": "Hải Đăng",
-  "text": "tối nay con đi đâu đó"
- },
- {
-  "key": "bocon_ghep_7_1",
+  "key": "thu1_muontien_0_1",
   "voice": "Ngọc Huyền",
-  "text": "con đi ăn với bạn Minh ạ"
+  "text": "mượn lại là sao"
  },
  {
-  "key": "bocon_ghep_7_2",
-  "voice": "Hải Đăng",
-  "text": "Minh bạn hay Minh người yêu"
+  "key": "thu1_muontien_0_2",
+  "voice": "Trúc Ly",
+  "text": "thì 500 nghìn hôm qua tao trả mày đó"
  },
  {
-  "key": "bocon_ghep_7_3",
+  "key": "thu1_muontien_0_3",
   "voice": "Ngọc Huyền",
-  "text": "dạ… bạn"
+  "text": "đó là tiền mày nợ tao mà"
  },
  {
-  "key": "bocon_ghep_7_4",
-  "voice": "Hải Đăng",
-  "text": "ừ"
+  "key": "thu1_muontien_0_4",
+  "voice": "Trúc Ly",
+  "text": "trả rồi thì giờ nó là tiền của mày đúng không"
  },
  {
-  "key": "bocon_ghep_7_5",
-  "voice": "Hải Đăng",
-  "text": "bố đặt bàn rồi, bàn bên cạnh"
- },
- {
-  "key": "bocon_ghep_9_0",
-  "voice": "Phạm Tuyên",
-  "text": "con ơi ét ô ét là gì"
- },
- {
-  "key": "bocon_ghep_9_1",
+  "key": "thu1_muontien_0_5",
   "voice": "Ngọc Huyền",
-  "text": "ét ô ét là kêu cứu đó bố"
+  "text": "ừ đúng"
  },
  {
-  "key": "bocon_ghep_9_2",
-  "voice": "Phạm Tuyên",
-  "text": "ừ, vậy bố đang ét ô ét"
+  "key": "thu1_muontien_0_6",
+  "voice": "Trúc Ly",
+  "text": "vậy cho tao mượn tiền của mày"
  },
  {
-  "key": "bocon_ghep_9_3",
+  "key": "thu1_muontien_2_0",
   "voice": "Ngọc Huyền",
-  "text": "bố ở đâu, có sao không ạ"
+  "text": "thôi được, tao chuyển rồi đó"
  },
  {
-  "key": "bocon_ghep_9_4",
-  "voice": "Phạm Tuyên",
-  "text": "bố đứng trước cổng trường"
+  "key": "thu1_muontien_2_1",
+  "voice": "Trúc Ly",
+  "text": "cảm ơn nha, mai tao trả"
  },
  {
-  "key": "bocon_ghep_9_5",
-  "voice": "Phạm Tuyên",
-  "text": "con ra đưa áo mưa cho bố đi"
+  "key": "thu1_muontien_2_2",
+  "voice": "Trúc Ly",
+  "text": "rồi mốt tao mượn lại"
  }
 ]
